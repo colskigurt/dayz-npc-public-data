@@ -1,9 +1,9 @@
-# DayZ 서버에서 계층 후보 5종 컴파일 확인 · 2026-12-27
+# DayZ 1,000개체 · 후열 양보와 애니메이션 갱신 비용 · 2026-12-27
 
-후보 B215~219를 별도 서버 미션 B230~234에서 컴파일했다. 공통 거리 경계 검사는 모두 통과했고 양보 대조와 후보는 의도한 차이를 보였다. 플레이어 접속과 1,000개체 성능은 이 시험에서 측정하지 않았다.
+후열 양보는 채택 보류. 표시 모델과 피격 수신기의 갱신 구간 합계 p95는 서버 갱신당 27.26~27.86ms였다. 바닐라와의 순수 애니메이션 CPU 차이는 아직 판정할 수 없다.
 
-[시험 보고서](reports/operations/pzl-server-check-20261227.md) · [측정값](data/pzl-server-check-20261227.json) · [직전 연구](reports/operations/pzl-animserver-20261227.md)
+[시험 보고서](reports/operations/pzl-live-gap-20261227.md) · [측정값](data/pzl-live-gap-20261227.json) · [직전 연구](reports/operations/pzl-server-check-20261227.md)
 
  다음 판단
 
-전용 시간이 확보되면 B215의 90초 연결 시험부터 진행한다. 이어 B216과 B218의 조건별 비용을 보고 활성 후보 적용 여부를 결정한다. 현재 성능 채택은 없다. [직전 애니메이션 비용 진단](https://github.com/colskigurt/dayz-npc-public-data/blob/main/reports/operations/pzl-animserver-20261227.md)의 활성 바닐라 대조도 접속 조건이 필요하다.
+접속 상태에서 바닐라와 커스텀의 실제 움직임을 먼저 맞추고, 피격 수신기의 추가 비용은 표시만 있는 조건과 분리한다. 피격 누락과 부위 불일치가 있으면 전투 후보로 채택하지 않는다.
