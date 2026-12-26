@@ -1,8 +1,8 @@
-# DayZ 1,000개체 · 고층 추적 시 상세 후열 비용 · 2026-12-27
+# DayZ 1,000개체 · 등반 경로와 보행 비용 분리 · 2026-12-27
 
-B161 진단 1회. 상세 후열 이동은 지상 20.61→고층 36.69ms/갱신. 증가분 16.08ms 중 지상 계획 0.57ms, 접촉 2.21ms, 그 외 약 13.30ms. 서버 p95 166.04ms. 20ms 미달. 최적화 미적용.
+B163 진단 1회. 지상→고층 상세 후열 이동 17.30→31.45ms/갱신. 보행 안의 접촉·지상 계획 외 구간 3.03→11.66ms. 서버 p95 147.33ms로 20ms 미달. 우회 후보 비교본은 준비 단계다.
 
-[시험 보고서](reports/operations/pzl-detailmeter-20261227.md) · [측정값](data/pzl-detailmeter-20261227.json) · [직전 연구](reports/operations/pzl-width-repeat-20261227.md)
+[시험 보고서](reports/operations/pzl-followmeter-20261227.md) · [측정값](data/pzl-followmeter-20261227.json) · [직전 연구](reports/operations/pzl-detailmeter-20261227.md)
 
  다음 판단
-현재 결과로는 지상 계획 주기나 지지 검사를 일괄 줄이지 않는다. 기존 DGBNativeTraversal.Follow에서 PlanConnection→DGBFixturePlanner.Select의 링크 순회와 DGBNativeAdmission.Choose의 독립적인 입구 투영·지지 확인, 일반 지상 보행 및 밀침을 분리한다. 같은 고층 장면에서 상세 이동 잔여 시간이 어느 호출에 집중되는지 확인된 뒤 해당 계산만 국소 변경한다. 공격·밀침·착지와 지속적인 재시도는 유지한다.
+B166에서 우회 시간과 제외 가능한 후보 수, 검증 전후 점수 불일치를 먼저 본다. 불일치가 있거나 실제 절감 여지가 작으면 B167은 진행하지 않는다. 효과가 기대되면 같은 조건의 B167에서 실제 호출 수, 보행·서버 시간, 명중·낙하·복귀와 실패를 대조한다.
