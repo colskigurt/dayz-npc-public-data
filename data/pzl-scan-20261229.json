@@ -1,0 +1,460 @@
+{
+  "basis": "existing runs only, no new game test",
+  "units": "server elapsed ms/update nested, LCalls/LSolves/LZero counts per update, server/client p50 p95 p99 ms",
+  "columns": {
+    "meanNMF": "near middle far",
+    "last": "near middle far",
+    "active": "mean max Combat.Active",
+    "near": "mean max tier3 within 1.45m XZ",
+    "grid": "sampled misses, fit if recentered, fit on target, max span, median slots until miss",
+    "ever": "contactSolves footRays jointSweeps playerContacts climbs drops landings",
+    "writes": "render pos/yaw receiver pos/yaw wings movingWings",
+    "pairs": "ordered neighbour pairs checked in offline samples"
+  },
+  "data": [
+    {
+      "run": "PZL200B307",
+      "sourceRunId": "runtime-20261229-005409",
+      "buildId": "CA035713539D0319EBB9A0349B38DED44DAA1C0883CCDEC76527B7F0EA0698C8",
+      "n": 200,
+      "server": [
+        26.264,
+        36.921,
+        41.055
+      ],
+      "client": [
+        12,
+        18,
+        19
+      ],
+      "unique": {
+        "BEGIN": 114,
+        "HIT": 114,
+        "ROOT_BLOCKED": 114,
+        "END": 114,
+        "LETHAL_CALLBACK": 20,
+        "DEAD": 20,
+        "DEATH_POSE_COMPLETE": 20,
+        "CORPSE_CONTACT": 20
+      },
+      "perUpdate": {
+        "flankDriveCum": 5.29,
+        "LPush": 4.461,
+        "LContact": 3.084,
+        "LFeet": 1.215,
+        "LWall": 1.052,
+        "LCalls": 72.356,
+        "LSolves": 65.53,
+        "LZero": 6.215
+      },
+      "ever": [
+        200,
+        200,
+        200,
+        159,
+        0,
+        0,
+        0
+      ],
+      "near": [
+        55.79,
+        98
+      ],
+      "equal": 89,
+      "pairs": 354145,
+      "frames": 3879,
+      "slots": 775800,
+      "samples": 89,
+      "meanNMF": [
+        97.2,
+        93.7,
+        0
+      ],
+      "last": [
+        100,
+        80,
+        0
+      ],
+      "active": [
+        2.33,
+        3
+      ],
+      "writes": [
+        553478,
+        388622,
+        552003,
+        741699,
+        397346,
+        235651
+      ],
+      "fixed192": 89,
+      "grid": [
+        0,
+        89,
+        89,
+        90,
+        0
+      ],
+      "ms": {
+        "director": 1.827,
+        "crowd": 2.798,
+        "fall": 0.059,
+        "commit": 0.941,
+        "milestones": 0.071,
+        "clock": 0.119,
+        "trace": 0.149
+      },
+      "cumMs": {
+        "perceptionCum": 0.485,
+        "socialCum": 0.474,
+        "pursuitCum": 0.033
+      },
+      "events": {
+        "FOLLOW": 20,
+        "DEAD": 20
+      },
+      "end": [
+        "bounds=0 calls=3879",
+        "fallback=0 calls=3879 enabled=false",
+        "mode=1 visits=15035326 forces=4920875 outside=9535816 lost=0",
+        "checks=28508 sharedOnly=4889 sensorTicks=1.27857e+07",
+        "lite=true possible=4.8596e+06 visited=49315 distances=49223 accepted=47202 ticks=1.6044e+06",
+        "frame=3879 admits=120 kills=20 failedShots=0 peak=100 maxAdd=2 cross=0 astar=8763 failed=0 edges=258 missing=0",
+        "nearDown=0 midDown=0 alertOn=0 alertOff=0 guard=577537 arcRuns=0 arcSkips=0 bad=0 probes=0"
+      ]
+    },
+    {
+      "run": "PZL500B317",
+      "sourceRunId": "runtime-20261229-011236",
+      "buildId": "48E156CFC65BEADB58C2AD0ED744F0390E08C417B5CF86E6EFB5802199616C2C",
+      "n": 500,
+      "server": [
+        75.004,
+        93.052,
+        109.922
+      ],
+      "client": [
+        13,
+        29,
+        30
+      ],
+      "unique": {
+        "BEGIN": 93,
+        "HIT": 92,
+        "ROOT_BLOCKED": 91,
+        "END": 89,
+        "LETHAL_CALLBACK": 20,
+        "DEAD": 20,
+        "DEATH_POSE_COMPLETE": 20,
+        "CORPSE_CONTACT": 20
+      },
+      "perUpdate": {
+        "flankDriveCum": 22.332,
+        "LPush": 18.689,
+        "LContact": 12.86,
+        "LFeet": 5.256,
+        "LWall": 4.169,
+        "LCalls": 316.078,
+        "LSolves": 298.086,
+        "LZero": 14.726
+      },
+      "ever": [
+        500,
+        500,
+        500,
+        135,
+        0,
+        0,
+        0
+      ],
+      "near": [
+        63.94,
+        99
+      ],
+      "equal": 87,
+      "pairs": 394155,
+      "frames": 1437,
+      "slots": 718500,
+      "samples": 87,
+      "meanNMF": [
+        98.9,
+        372.5,
+        19.6
+      ],
+      "last": [
+        100,
+        380,
+        0
+      ],
+      "active": [
+        2.71,
+        3
+      ],
+      "writes": [
+        564015,
+        330154,
+        563294,
+        707996,
+        577250,
+        437654
+      ],
+      "fixed192": 87,
+      "grid": [
+        32,
+        80,
+        76,
+        168,
+        5.5
+      ],
+      "ms": {
+        "director": 7.271,
+        "crowd": 3.81,
+        "fall": 0.139,
+        "commit": 2.291,
+        "milestones": 0.185,
+        "clock": 0.449,
+        "trace": 0.521
+      },
+      "cumMs": {
+        "perceptionCum": 3.216,
+        "socialCum": 1.12,
+        "pursuitCum": 0.162
+      },
+      "events": {
+        "FOLLOW": 20,
+        "DEAD": 20
+      },
+      "end": [
+        "bounds=703 calls=1437",
+        "fallback=0 calls=1437 enabled=false",
+        "mode=1 visits=5487704 forces=1769083 outside=3565327 lost=0",
+        "checks=37875 sharedOnly=44470 sensorTicks=3.79583e+07",
+        "lite=true possible=1.3607e+07 visited=413521 distances=411599 accepted=175294 ticks=2.49699e+06",
+        "frame=1437 admits=120 kills=20 failedShots=0 peak=100 maxAdd=2 cross=100 astar=8710 failed=0 edges=362 missing=0",
+        "nearDown=0 midDown=0 alertOn=0 alertOff=0 guard=464690 arcRuns=4105 arcSkips=44004 bad=0 probes=0"
+      ]
+    },
+    {
+      "run": "PZL1000B310",
+      "sourceRunId": "runtime-20261229-010305",
+      "buildId": "EEF8160F04438128CA2047EED4C265E3A6E05DC9D2E691F7F96693A94CF8E263",
+      "n": 1000,
+      "server": [
+        144.034,
+        292.271,
+        325.264
+      ],
+      "client": [
+        22,
+        56,
+        64
+      ],
+      "unique": {
+        "BEGIN": 45,
+        "HIT": 45,
+        "ROOT_BLOCKED": 44,
+        "END": 42,
+        "LETHAL_CALLBACK": 20,
+        "DEAD": 20,
+        "DEATH_POSE_COMPLETE": 20,
+        "CORPSE_CONTACT": 20
+      },
+      "perUpdate": {
+        "flankDriveCum": 44.477,
+        "LPush": 28.166,
+        "LContact": 19.963,
+        "LFeet": 7.765,
+        "LWall": 7.263,
+        "LCalls": 422.654,
+        "LSolves": 385.626,
+        "LZero": 16.02
+      },
+      "ever": [
+        868,
+        868,
+        868,
+        179,
+        0,
+        0,
+        0
+      ],
+      "near": [
+        66.49,
+        89
+      ],
+      "equal": 84,
+      "pairs": 1451860,
+      "frames": 641,
+      "slots": 641000,
+      "samples": 84,
+      "meanNMF": [
+        97.7,
+        783.4,
+        110
+      ],
+      "last": [
+        100,
+        880,
+        0
+      ],
+      "active": [
+        2.74,
+        3
+      ],
+      "writes": [
+        598994,
+        576337,
+        598293,
+        637292,
+        579350,
+        546091
+      ],
+      "fixed192": 84,
+      "grid": [
+        52,
+        80,
+        75,
+        171,
+        3
+      ],
+      "ms": {
+        "director": 24.653,
+        "crowd": 12.108,
+        "fall": 0.291,
+        "commit": 4.129,
+        "milestones": 0.337,
+        "clock": 1.605,
+        "trace": 1.441
+      },
+      "cumMs": {
+        "perceptionCum": 15.673,
+        "socialCum": 1.528,
+        "pursuitCum": 0.509
+      },
+      "events": {
+        "FOLLOW": 20,
+        "DEAD": 20
+      },
+      "end": [
+        "bounds=500 calls=641",
+        "fallback=0 calls=641 enabled=false",
+        "mode=1 visits=7896912 forces=3036810 outside=4565076 lost=0",
+        "checks=52589 sharedOnly=102377 sensorTicks=9.07864e+07",
+        "lite=true possible=3.3857e+07 visited=754229 distances=752850 accepted=268213 ticks=3.24249e+06",
+        "frame=641 admits=120 kills=20 failedShots=0 peak=100 maxAdd=2 cross=600 astar=8211 failed=0 edges=166 missing=0",
+        "nearDown=0 midDown=0 alertOn=0 alertOff=0 guard=264846 arcRuns=22903 arcSkips=93480 bad=0 probes=0"
+      ]
+    },
+    {
+      "run": "PZL1000B319",
+      "sourceRunId": "runtime-20261229-011538",
+      "buildId": "B03B112AE96CEDA7F619AC356B2EAA5AE93D24D9A767CAEFC781774890A226E6",
+      "n": 1000,
+      "server": [
+        143.8,
+        183.872,
+        194.532
+      ],
+      "client": [
+        20,
+        51,
+        53
+      ],
+      "unique": {
+        "BEGIN": 51,
+        "HIT": 51,
+        "ROOT_BLOCKED": 49,
+        "END": 48,
+        "LETHAL_CALLBACK": 20,
+        "DEAD": 20,
+        "DEATH_POSE_COMPLETE": 20,
+        "CORPSE_CONTACT": 20
+      },
+      "perUpdate": {
+        "flankDriveCum": 36.946,
+        "LPush": 23.877,
+        "LContact": 16.824,
+        "LFeet": 6.772,
+        "LWall": 5.446,
+        "LCalls": 386.789,
+        "LSolves": 359.567,
+        "LZero": 20.276
+      },
+      "ever": [
+        921,
+        921,
+        921,
+        99,
+        0,
+        0,
+        0
+      ],
+      "near": [
+        63.48,
+        96
+      ],
+      "equal": 84,
+      "pairs": 420642,
+      "frames": 739,
+      "slots": 739000,
+      "samples": 84,
+      "meanNMF": [
+        98.1,
+        671.8,
+        221.1
+      ],
+      "last": [
+        100,
+        880,
+        0
+      ],
+      "active": [
+        2.68,
+        3
+      ],
+      "writes": [
+        568811,
+        501238,
+        568107,
+        733752,
+        667550,
+        505431
+      ],
+      "fixed192": 84,
+      "grid": [
+        71,
+        70,
+        64,
+        171,
+        3
+      ],
+      "ms": {
+        "director": 19.312,
+        "crowd": 6.208,
+        "fall": 0.288,
+        "commit": 4.485,
+        "milestones": 0.388,
+        "clock": 1.634,
+        "trace": 1.455
+      },
+      "cumMs": {
+        "perceptionCum": 9.651,
+        "socialCum": 1.8,
+        "pursuitCum": 0.655
+      },
+      "events": {
+        "FOLLOW": 20,
+        "DEAD": 20
+      },
+      "end": [
+        "bounds=643 calls=739",
+        "fallback=0 calls=739 enabled=false",
+        "mode=1 visits=3159345 forces=949616 outside=2113969 lost=0",
+        "checks=38459 sharedOnly=117530 sensorTicks=5.81793e+07",
+        "lite=true possible=2.6506e+07 visited=1.94952e+06 distances=1.93511e+06 accepted=266467 ticks=5.00363e+06",
+        "frame=739 admits=120 kills=20 failedShots=0 peak=100 maxAdd=2 cross=600 astar=8339 failed=0 edges=236 missing=0",
+        "nearDown=0 midDown=0 alertOn=0 alertOff=0 guard=270031 arcRuns=58988 arcSkips=156707 bad=0 probes=0"
+      ]
+    }
+  ]
+}
