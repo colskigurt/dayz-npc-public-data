@@ -1,0 +1,854 @@
+{
+ "summary": "이동 전투 1쌍에서 서버 p95 336.34→335.43ms, 명중 50→41. 양쪽 모두 후반 5분 공격 시작 0건. 고정 시험 효과의 이동 전투 재현 미확인. 후보 미채택.",
+ "rows": [
+  {
+   "diagnostic": {
+    "beginHistogram": {
+     "1": 105
+    },
+    "orphan": [
+     96,
+     157,
+     174
+    ],
+    "orphanDead": [
+     96,
+     157,
+     174
+    ],
+    "lateReach": 92,
+    "lateNoStart": 0,
+    "activeEnd": 0,
+    "endStartHistogram": {
+     "1": 105,
+     "0": 895
+    },
+    "near": [
+     {
+      "all": 1452,
+      "visible": 1370,
+      "recent": 1353,
+      "FOLLOW": 1451,
+      "CHASE": 1376,
+      "INVESTIGATE": 75,
+      "DEAD": 2
+     },
+     {
+      "all": 1123,
+      "visible": 1079,
+      "recent": 1051,
+      "FOLLOW": 1123,
+      "CHASE": 1067,
+      "INVESTIGATE": 56
+     },
+     {
+      "all": 907,
+      "visible": 863,
+      "recent": 817,
+      "FOLLOW": 907,
+      "CHASE": 826,
+      "INVESTIGATE": 81
+     },
+     {
+      "all": 886,
+      "visible": 817,
+      "recent": 763,
+      "FOLLOW": 886,
+      "CHASE": 790,
+      "INVESTIGATE": 96
+     }
+    ]
+   },
+   "run": "PZL1000B9754",
+   "reach": [
+    [
+     118,
+     2841,
+     120,
+     13256
+    ],
+    [
+     76,
+     1582,
+     100,
+     13299
+    ],
+    [
+     80,
+     955,
+     100,
+     13193
+    ],
+    [
+     71,
+     918,
+     100,
+     13460
+    ]
+   ],
+   "arm": "A",
+   "n": 1000,
+   "scenario": "moving600",
+   "sourceRunId": "runtime-20270101-191356",
+   "buildId": "8d45ee97cd73bb4a08233e341c4c092033ec6dac81e74f7eac612e878d0aed7b",
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "spawn": "721ba0a52c505fa7c8aaa6b96ec57ebaea5393372c261c4b66e71368cb9ae347",
+   "rawHash": "b9e97eb35506b8893929edbe4366cad416be8a2f96911a91cafbf3e00615755e",
+   "server": [
+    211.597,
+    336.344,
+    379.252
+   ],
+   "client": [
+    22.0,
+    52.0,
+    57.0
+   ],
+   "legacy": [
+    148.9688,
+    290.2396,
+    345.3816
+   ],
+   "cpu": [
+    1000.44,
+    1798.257
+   ],
+   "common": {
+    "window": [
+     40.57271630509246,
+     70.1889
+    ],
+    "ticks": 151,
+    "ms": [
+     181.509,
+     315.4233,
+     353.5851
+    ],
+    "rxWindow": [
+     40.9999,
+     70.4889
+    ],
+    "receivers": [
+     194,
+     732
+    ],
+    "physics": 48155,
+    "anim": 48155,
+    "hits": 6,
+    "unique": 6,
+    "sampleMetres": 12040.49,
+    "observedAgentSec": 28008.26,
+    "LPush": 60.8917,
+    "LContact": 38.2499,
+    "LCalls": 837.6133,
+    "LSolves": 746.9467,
+    "PAccept": 688.3933,
+    "PNoXZ": 58.5533
+   },
+   "whole": {
+    "window": [
+     10,
+     595
+    ],
+    "p": [
+     211.597,
+     336.344,
+     379.252
+    ],
+    "ticks": 2714,
+    "hostTimes": [
+     10.115,
+     595.102
+    ],
+    "rx": [
+     147,
+     998
+    ],
+    "delta": [
+     93,
+     41,
+     2314149,
+     2314149,
+     20
+    ],
+    "travel": 139445.52,
+    "samples": 512268,
+    "cost": {
+     "LSolves": 890.1456,
+     "PAccept": 842.0376,
+     "LContact": 41.789,
+     "LFeet": 16.1865,
+     "LWall": 9.8466,
+     "LPush": 62.6258,
+     "perceptionCum": 36.512
+    }
+   },
+   "cycles": [
+    {
+     "window": [
+      0,
+      150
+     ],
+     "p": [
+      152.457,
+      332.402,
+      380.35
+     ],
+     "ticks": 982,
+     "hostTimes": [
+      0.0,
+      150.021
+     ],
+     "rx": [
+      18,
+      986
+     ],
+     "delta": [
+      67,
+      32,
+      415630,
+      415630,
+      20
+     ],
+     "travel": 75050.35,
+     "samples": 134188,
+     "cost": {
+      "LSolves": 580.3941,
+      "PAccept": 544.4165,
+      "LContact": 27.1978,
+      "LFeet": 10.3434,
+      "LWall": 6.2501,
+      "LPush": 41.6977,
+      "perceptionCum": 23.9908
+     }
+    },
+    {
+     "window": [
+      150,
+      300
+     ],
+     "p": [
+      237.829,
+      344.859,
+      372.65
+     ],
+     "ticks": 634,
+     "hostTimes": [
+      150.021,
+      299.508
+     ],
+     "rx": [
+      986,
+      994
+     ],
+     "delta": [
+      38,
+      18,
+      612691,
+      612691,
+      0
+     ],
+     "travel": 23010.72,
+     "samples": 130340,
+     "cost": {
+      "LSolves": 938.188,
+      "PAccept": 888.2543,
+      "LContact": 45.9182,
+      "LFeet": 18.0919,
+      "LWall": 10.3419,
+      "LPush": 68.6297,
+      "perceptionCum": 45.1731
+     }
+    },
+    {
+     "window": [
+      300,
+      450
+     ],
+     "p": [
+      207.608,
+      317.152,
+      355.584
+     ],
+     "ticks": 694,
+     "hostTimes": [
+      299.508,
+      449.522
+     ],
+     "rx": [
+      994,
+      998
+     ],
+     "delta": [
+      0,
+      0,
+      678503,
+      678503,
+      0
+     ],
+     "travel": 24625.35,
+     "samples": 128380,
+     "cost": {
+      "LSolves": 952.3651,
+      "PAccept": 906.6378,
+      "LContact": 42.8166,
+      "LFeet": 16.9056,
+      "LWall": 10.3791,
+      "LPush": 63.9665,
+      "perceptionCum": 32.5414
+     }
+    },
+    {
+     "window": [
+      450,
+      600
+     ],
+     "p": [
+      217.405,
+      334.96,
+      388.518
+     ],
+     "ticks": 661,
+     "hostTimes": [
+      449.522,
+      599.404
+     ],
+     "rx": [
+      998,
+      998
+     ],
+     "delta": [
+      0,
+      0,
+      645480,
+      645480,
+      0
+     ],
+     "travel": 23566.13,
+     "samples": 131320,
+     "cost": {
+      "LSolves": 953.0864,
+      "PAccept": 902.2121,
+      "LContact": 44.6773,
+      "LFeet": 16.925,
+      "LWall": 11.0167,
+      "LPush": 65.9545,
+      "perceptionCum": 38.9803
+     }
+    }
+   ],
+   "channel": {
+    "width": 2.51845,
+    "rebuilds": 69,
+    "ms": 1626.49,
+    "hitMinutes": [
+     23,
+     0,
+     15,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sidePassages": [
+     193,
+     489,
+     419
+    ],
+    "steps": 0,
+    "crossSample": 131
+   },
+   "hits": 50,
+   "unique": 50,
+   "events": {
+    "BEGIN": 105,
+    "HIT": 50,
+    "ROOT_BLOCKED": 414,
+    "END": 102,
+    "HIT_REJECTED": 52,
+    "LETHAL_CALLBACK": 20,
+    "DEAD": 20,
+    "DEATH_POSE_COMPLETE": 20,
+    "CORPSE_CONTACT": 20
+   },
+   "dead": 20,
+   "replacement": 20,
+   "shot": 20,
+   "hitByMinute": [
+    23,
+    0,
+    15,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "hostEnd": [
+    1000,
+    998,
+    105,
+    50,
+    2356432,
+    2356432,
+    20
+   ],
+   "front": 120,
+   "front2": 120,
+   "missed": 0,
+   "missingAtShot": 0,
+   "dup": 0,
+   "lost": 0,
+   "bad": 0,
+   "deltaXZ": 0.000534,
+   "pathSamples": 2973,
+   "last": 600.088,
+   "clockOffset": 14.514,
+   "watchSeconds": 621.848,
+   "watchCpu": [
+    981.777,
+    1537.127
+   ],
+   "audits": 41323.0,
+   "adaptive": [
+    599.404,
+    0.0,
+    0.0,
+    1527157.0,
+    0.0,
+    0.0,
+    1322332.0
+   ]
+  },
+  {
+   "diagnostic": {
+    "beginHistogram": {
+     "1": 104
+    },
+    "orphan": [
+     276
+    ],
+    "orphanDead": [
+     276
+    ],
+    "lateReach": 93,
+    "lateNoStart": 0,
+    "activeEnd": 0,
+    "endStartHistogram": {
+     "1": 104,
+     "0": 896
+    },
+    "near": [
+     {
+      "all": 1288,
+      "visible": 1226,
+      "recent": 1209,
+      "FOLLOW": 1285,
+      "CHASE": 1237,
+      "INVESTIGATE": 48,
+      "DEAD": 6
+     },
+     {
+      "all": 1029,
+      "visible": 964,
+      "recent": 942,
+      "FOLLOW": 1029,
+      "CHASE": 961,
+      "INVESTIGATE": 68
+     },
+     {
+      "all": 848,
+      "visible": 784,
+      "recent": 740,
+      "FOLLOW": 848,
+      "CHASE": 751,
+      "INVESTIGATE": 97
+     },
+     {
+      "all": 833,
+      "visible": 795,
+      "recent": 762,
+      "FOLLOW": 833,
+      "CHASE": 777,
+      "INVESTIGATE": 56
+     }
+    ]
+   },
+   "run": "PZL1000B9757",
+   "reach": [
+    [
+     119,
+     2902,
+     120,
+     13389
+    ],
+    [
+     84,
+     1412,
+     100,
+     13268
+    ],
+    [
+     76,
+     890,
+     100,
+     13276
+    ],
+    [
+     78,
+     947,
+     100,
+     13173
+    ]
+   ],
+   "arm": "B",
+   "n": 1000,
+   "scenario": "moving600",
+   "sourceRunId": "runtime-20270101-192530",
+   "buildId": "975e49d0b3a74ece152eff3aee8530374a12617a0e7b7cd05cfe5313f0932b5a",
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "spawn": "721ba0a52c505fa7c8aaa6b96ec57ebaea5393372c261c4b66e71368cb9ae347",
+   "rawHash": "4c35660cd055bbfa60f783b208ce530bbe5708d6383e4d398af62cb53f628e27",
+   "server": [
+    194.783,
+    335.43,
+    400.727
+   ],
+   "client": [
+    22.0,
+    53.0,
+    58.0
+   ],
+   "legacy": [
+    145.4051,
+    284.1462,
+    325.8319
+   ],
+   "cpu": [
+    985.951,
+    1712.444
+   ],
+   "common": {
+    "window": [
+     40.514746962900595,
+     70.2731
+    ],
+    "ticks": 159,
+    "ms": [
+     172.0675,
+     302.0159,
+     335.1147
+    ],
+    "rxWindow": [
+     40.772,
+     70.2731
+    ],
+    "receivers": [
+     193,
+     766
+    ],
+    "physics": 51257,
+    "anim": 51257,
+    "hits": 5,
+    "unique": 5,
+    "sampleMetres": 12261.71,
+    "observedAgentSec": 29122.01,
+    "LPush": 56.0157,
+    "LContact": 33.7296,
+    "LCalls": 842.4114,
+    "LSolves": 752.5,
+    "PAccept": 701.7025,
+    "PNoXZ": 50.7975
+   },
+   "whole": {
+    "window": [
+     10,
+     595
+    ],
+    "p": [
+     194.783,
+     335.43,
+     400.727
+    ],
+    "ticks": 2912,
+    "hostTimes": [
+     10.246,
+     595.309
+    ],
+    "rx": [
+     138,
+     999
+    ],
+    "delta": [
+     95,
+     32,
+     2499254,
+     2499254,
+     20
+    ],
+    "travel": 143487.36,
+    "samples": 510319,
+    "cost": {
+     "LSolves": 889.8578,
+     "PAccept": 841.7905,
+     "LContact": 33.7155,
+     "LFeet": 10.825,
+     "LWall": 7.7245,
+     "LPush": 54.8652,
+     "perceptionCum": 33.8763
+    }
+   },
+   "cycles": [
+    {
+     "window": [
+      0,
+      150
+     ],
+     "p": [
+      148.664,
+      354.465,
+      431.132
+     ],
+     "ticks": 1029,
+     "hostTimes": [
+      0.0,
+      150.432
+     ],
+     "rx": [
+      18,
+      983
+     ],
+     "delta": [
+      71,
+      30,
+      449873,
+      449873,
+      20
+     ],
+     "travel": 75765.84,
+     "samples": 135179,
+     "cost": {
+      "LSolves": 584.0515,
+      "PAccept": 548.4276,
+      "LContact": 23.936,
+      "LFeet": 8.6665,
+      "LWall": 5.055,
+      "LPush": 38.936,
+      "perceptionCum": 24.7928
+     }
+    },
+    {
+     "window": [
+      150,
+      300
+     ],
+     "p": [
+      197.545,
+      342.505,
+      375.762
+     ],
+     "ticks": 716,
+     "hostTimes": [
+      150.432,
+      299.527
+     ],
+     "rx": [
+      983,
+      997
+     ],
+     "delta": [
+      33,
+      11,
+      691785,
+      691785,
+      0
+     ],
+     "travel": 24462.55,
+     "samples": 129360,
+     "cost": {
+      "LSolves": 933.6867,
+      "PAccept": 885.1483,
+      "LContact": 35.355,
+      "LFeet": 12.033,
+      "LWall": 7.7572,
+      "LPush": 58.2124,
+      "perceptionCum": 37.1178
+     }
+    },
+    {
+     "window": [
+      300,
+      450
+     ],
+     "p": [
+      204.942,
+      326.92,
+      386.321
+     ],
+     "ticks": 696,
+     "hostTimes": [
+      299.527,
+      449.931
+     ],
+     "rx": [
+      997,
+      999
+     ],
+     "delta": [
+      0,
+      0,
+      682729,
+      682729,
+      0
+     ],
+     "travel": 24731.05,
+     "samples": 129360,
+     "cost": {
+      "LSolves": 954.3698,
+      "PAccept": 907.0216,
+      "LContact": 35.64,
+      "LFeet": 10.8744,
+      "LWall": 8.4799,
+      "LPush": 57.4499,
+      "perceptionCum": 35.3213
+     }
+    },
+    {
+     "window": [
+      450,
+      600
+     ],
+     "p": [
+      196.737,
+      306.819,
+      379.076
+     ],
+     "ticks": 733,
+     "hostTimes": [
+      449.931,
+      599.959
+     ],
+     "rx": [
+      999,
+      999
+     ],
+     "delta": [
+      0,
+      0,
+      717607,
+      717607,
+      0
+     ],
+     "travel": 24914.48,
+     "samples": 128380,
+     "cost": {
+      "LSolves": 954.7623,
+      "PAccept": 903.4153,
+      "LContact": 34.0355,
+      "LFeet": 9.4451,
+      "LWall": 8.5495,
+      "LPush": 55.1626,
+      "perceptionCum": 31.8902
+     }
+    }
+   ],
+   "channel": {
+    "width": 2.51845,
+    "rebuilds": 69,
+    "ms": 1585.12,
+    "hitMinutes": [
+     21,
+     0,
+     15,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sidePassages": [
+     210,
+     498,
+     450
+    ],
+    "steps": 0,
+    "crossSample": 132
+   },
+   "hits": 41,
+   "unique": 41,
+   "events": {
+    "BEGIN": 104,
+    "HIT": 41,
+    "ROOT_BLOCKED": 315,
+    "END": 103,
+    "HIT_REJECTED": 62,
+    "LETHAL_CALLBACK": 20,
+    "DEAD": 20,
+    "DEATH_POSE_COMPLETE": 20,
+    "CORPSE_CONTACT": 20
+   },
+   "dead": 20,
+   "replacement": 20,
+   "shot": 20,
+   "hitByMinute": [
+    21,
+    0,
+    15,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "hostEnd": [
+    1000,
+    999,
+    104,
+    41,
+    2546154,
+    2546154,
+    20
+   ],
+   "front": 120,
+   "front2": 120,
+   "missed": 0,
+   "missingAtShot": 0,
+   "dup": 0,
+   "lost": 0,
+   "bad": 0,
+   "deltaXZ": 0.000537,
+   "pathSamples": 3176,
+   "last": 600.148,
+   "clockOffset": 16.775,
+   "watchSeconds": 624.398,
+   "watchCpu": [
+    982.947,
+    1542.261
+   ],
+   "audits": 43753.0,
+   "adaptive": [
+    599.959,
+    1055103.0,
+    334353.0,
+    268411.0,
+    1028167.0,
+    331441.0,
+    40458.0
+   ]
+  }
+ ],
+ "cpuOrder": [
+  "server",
+  "client"
+ ],
+ "diff": "--- \n+++ \n@@ -1881 +1881 @@\n-        if(false)\n+        if(true)\n"
+}
