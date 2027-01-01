@@ -1,0 +1,1436 @@
+{
+ "summary": "1000 고정 90초 AB·BA 2쌍. 서버 p95 −11.07/−7.55ms, 명중 61/60회씩 동일. 공통 중간층 20m 미진입 증가와 CPU 일관성 부족으로 미채택.",
+ "rows": [
+  {
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "run": "PZL1000B10254",
+   "arm": "diagnostic",
+   "sourceRunId": "runtime-20270101-204135",
+   "buildId": "4f089b231a5c7c398372be9ca212c14175a79a97b3092a8d84737794020e9bca",
+   "spawn": "721ba0a52c505fa7c8aaa6b96ec57ebaea5393372c261c4b66e71368cb9ae347",
+   "n": 1000,
+   "scenario": "fixed90",
+   "gates": {
+    "NEXT_FRESH_VISUAL": 8221,
+    "NEXT_OLDER_ATTACK_WAITER": 1020,
+    "NEXT_START": 6,
+    "NEXT_ATTACK_CAPACITY": 31,
+    "FIRST_FRESH_VISUAL": 338,
+    "FIRST_OLDER_ATTACK_WAITER": 32074,
+    "FIRST_ATTACK_CAPACITY": 650,
+    "FIRST_START": 53,
+    "NEXT_COOLDOWN": 508
+   },
+   "begins": 59,
+   "attackers": 53,
+   "repeats": 6,
+   "afterGoal": 3,
+   "histogram": {
+    "1": 50,
+    "5": 1,
+    "2": 2
+   },
+   "hits": 58,
+   "unique": 52,
+   "goalUpdates": 59,
+   "goalSurvivors": 39,
+   "minRepeat": 5.600000000000001,
+   "rawHash": "4c19c68799322569ae45b8355cb06093480acfb7c26b21fda6a41708d680d0ce",
+   "server": [
+    133.9523,
+    174.7275,
+    190.1903
+   ],
+   "client": [
+    16.0,
+    35.0,
+    38.0
+   ],
+   "cpu": [
+    993.369,
+    1792.333
+   ],
+   "common": {
+    "window": [
+     40.52263825881214,
+     70.361
+    ],
+    "ticks": 195,
+    "ms": [
+     151.9987,
+     180.1695,
+     198.7315
+    ],
+    "rxWindow": [
+     40.156,
+     70.361
+    ],
+    "receivers": [
+     235,
+     271
+    ],
+    "physics": 47959,
+    "anim": 47959,
+    "hits": 16,
+    "unique": 14,
+    "sampleMetres": 5400.08,
+    "observedAgentSec": 28780.47,
+    "LPush": 49.8318,
+    "LContact": 32.6009,
+    "LCalls": 938.5928,
+    "LSolves": 919.0515,
+    "PAccept": 901.7423,
+    "PNoXZ": 17.3093
+   },
+   "missed": 0,
+   "dup": 0,
+   "dead": 20,
+   "replacement": 20,
+   "lastHit": 87.522,
+   "reuse": false,
+   "rawDataBytes": 268889692,
+   "hostCounts": [
+    235,
+    271
+   ]
+  },
+  {
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "run": "PZL64B10334",
+   "arm": "shadow",
+   "sourceRunId": "runtime-20270101-204522",
+   "buildId": "bb8c19b3add42884123d732973deb9b167d7a345f477ae802d42c335fdb31f4d",
+   "spawn": "b83f20de875bc0db554f15e9ecf72ada3e2f06466742bdb18e4c28a727156f74",
+   "n": 64,
+   "scenario": "fixed90",
+   "gates": {
+    "NEXT_FRESH_VISUAL": 441,
+    "NEXT_OLDER_ATTACK_WAITER": 2168,
+    "NEXT_START": 99,
+    "FIRST_OLDER_ATTACK_WAITER": 4696,
+    "FIRST_FRESH_VISUAL": 174,
+    "NEXT_ATTACK_CAPACITY": 1799,
+    "FIRST_ATTACK_CAPACITY": 908,
+    "FIRST_START": 36,
+    "NEXT_COOLDOWN": 6716
+   },
+   "begins": 135,
+   "attackers": 36,
+   "repeats": 99,
+   "afterGoal": 22,
+   "histogram": {
+    "2": 8,
+    "6": 2,
+    "23": 1,
+    "3": 2,
+    "5": 1,
+    "15": 1,
+    "1": 14,
+    "10": 1,
+    "8": 1,
+    "4": 3,
+    "7": 2
+   },
+   "hits": 134,
+   "unique": 36,
+   "goalUpdates": 36,
+   "goalSurvivors": 16,
+   "minRepeat": 1.2000000000000028,
+   "rawHash": "b7e3ae30e4272d1e38bfc0411762e95c039006a4ac72597e6eaf13751cca4c55",
+   "server": [
+    16.7208,
+    32.0156,
+    33.3195
+   ],
+   "client": [
+    10.0,
+    16.0,
+    16.0
+   ],
+   "cpu": [
+    354.279,
+    1515.255
+   ],
+   "common": {
+    "window": [
+     40.77380988591667,
+     70.6984
+    ],
+    "ticks": 1497,
+    "ms": [
+     17.1956,
+     32.0541,
+     33.1751
+    ],
+    "rxWindow": [
+     40.6194,
+     71.0394
+    ],
+    "receivers": [
+     63,
+     63
+    ],
+    "physics": 30543,
+    "anim": 30543,
+    "hits": 47,
+    "unique": 18,
+    "sampleMetres": 605.73,
+    "observedAgentSec": 1447.51,
+    "LPush": 1.0535,
+    "LContact": 0.717,
+    "LCalls": 17.742,
+    "LSolves": 17.123,
+    "PAccept": 14.639,
+    "PNoXZ": 2.484
+   },
+   "missed": 0,
+   "dup": 0,
+   "dead": 20,
+   "replacement": 20,
+   "lastHit": 89.189,
+   "micro103": {
+    "eligible": 115,
+    "used": 115,
+    "open": 65,
+    "checked": 65,
+    "wall": 0,
+    "foot": 0
+   },
+   "cost40": {
+    "LPush": 1.0588,
+    "LContact": 0.7208,
+    "LFeet": 0.2591,
+    "LWall": 0.2014,
+    "LCalls": 17.8692,
+    "LSolves": 17.2308,
+    "PAccept": 14.7472,
+    "PBlocked": 2.3823,
+    "LNear": 2.7211,
+    "PNoXZ": 2.4837,
+    "PNoXZTicks": 0.2396,
+    "PSmall": 0.0774,
+    "PSmallTicks": 0.0043,
+    "PZeroFall": 0.0
+   },
+   "pushSums": [
+    1441.349,
+    1343.793
+   ],
+   "fixedLow": 1,
+   "forward": 1.9557966666666666,
+   "entry": {
+    "20": [
+     64,
+     5.371
+    ],
+    "2": [
+     60,
+     25.249
+    ]
+   },
+   "contact": {
+    "LPush": 1.0588,
+    "LCalls": 17.8692,
+    "LContact": 0.7208,
+    "LSolves": 17.2308
+   },
+   "high": 0,
+   "terminals": {
+    "FOLLOW": 44,
+    "DEAD": 20
+   },
+   "failures": {},
+   "fallAudit": {},
+   "unresolved": [],
+   "finalOther": {},
+   "noHigh": [],
+   "adaptive": [
+    89.2658,
+    0.0,
+    0.0,
+    730.0,
+    0.0,
+    0.0,
+    537.0
+   ],
+   "reuse": false,
+   "rawDataBytes": 38047816,
+   "hostCounts": [
+    63,
+    63
+   ]
+  },
+  {
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "run": "PZL64B10332",
+   "arm": "A",
+   "sourceRunId": "runtime-20270101-204825",
+   "buildId": "2858db0bd1ae59d3ef845fe858f622dcb72cb94505ffe91e724f07570da0420d",
+   "spawn": "b83f20de875bc0db554f15e9ecf72ada3e2f06466742bdb18e4c28a727156f74",
+   "n": 64,
+   "scenario": "fixed90",
+   "gates": {
+    "NEXT_FRESH_VISUAL": 862,
+    "NEXT_OLDER_ATTACK_WAITER": 1665,
+    "NEXT_START": 87,
+    "FIRST_OLDER_ATTACK_WAITER": 3385,
+    "FIRST_FRESH_VISUAL": 153,
+    "NEXT_ATTACK_CAPACITY": 1059,
+    "FIRST_ATTACK_CAPACITY": 939,
+    "FIRST_START": 36,
+    "NEXT_COOLDOWN": 6053
+   },
+   "begins": 123,
+   "attackers": 36,
+   "repeats": 87,
+   "afterGoal": 22,
+   "histogram": {
+    "6": 2,
+    "2": 9,
+    "1": 14,
+    "4": 2,
+    "7": 2,
+    "24": 1,
+    "3": 3,
+    "10": 1,
+    "9": 1,
+    "5": 1
+   },
+   "hits": 123,
+   "unique": 36,
+   "goalUpdates": 36,
+   "goalSurvivors": 16,
+   "minRepeat": 1.2000000000000028,
+   "rawHash": "f3bf9654d5d93096c4fc922661b4d17adff8b1043fa5a7bb4c1302fa4aebc99a",
+   "server": [
+    16.3782,
+    32.0076,
+    33.0982
+   ],
+   "client": [
+    10.0,
+    16.0,
+    16.0
+   ],
+   "cpu": [
+    258.921,
+    1391.981
+   ],
+   "common": {
+    "window": [
+     40.627915396921814,
+     70.5713
+    ],
+    "ticks": 1498,
+    "ms": [
+     16.3799,
+     32.1027,
+     33.1677
+    ],
+    "rxWindow": [
+     40.5266,
+     70.8993
+    ],
+    "receivers": [
+     61,
+     61
+    ],
+    "physics": 29290,
+    "anim": 29290,
+    "hits": 41,
+    "unique": 16,
+    "sampleMetres": 593.41,
+    "observedAgentSec": 1447.04,
+    "LPush": 0.902,
+    "LContact": 0.581,
+    "LCalls": 17.145,
+    "LSolves": 15.817,
+    "PAccept": 14.4629,
+    "PNoXZ": 1.3567
+   },
+   "missed": 0,
+   "dup": 0,
+   "dead": 20,
+   "replacement": 20,
+   "lastHit": 89.867,
+   "micro103": {
+    "eligible": 670,
+    "used": 0,
+    "open": 0,
+    "checked": 0,
+    "wall": 0,
+    "foot": 0
+   },
+   "cost40": {
+    "LPush": 0.9105,
+    "LContact": 0.5862,
+    "LFeet": 0.2106,
+    "LWall": 0.1708,
+    "LCalls": 17.2802,
+    "LSolves": 15.9573,
+    "PAccept": 14.5997,
+    "PBlocked": 1.1361,
+    "LNear": 1.7732,
+    "PNoXZ": 1.3576,
+    "PNoXZTicks": 0.1422,
+    "PSmall": 0.1734,
+    "PSmallTicks": 0.0086,
+    "PZeroFall": 0.0
+   },
+   "pushSums": [
+    1245.662,
+    1177.938
+   ],
+   "fixedLow": 4,
+   "forward": 0.7500666666666667,
+   "entry": {
+    "20": [
+     64,
+     5.206
+    ],
+    "2": [
+     53,
+     33.912
+    ]
+   },
+   "contact": {
+    "LPush": 0.9105,
+    "LCalls": 17.2802,
+    "LContact": 0.5862,
+    "LSolves": 15.9573
+   },
+   "high": 0,
+   "terminals": {
+    "FOLLOW": 44,
+    "DEAD": 20
+   },
+   "failures": {},
+   "fallAudit": {},
+   "unresolved": [],
+   "finalOther": {},
+   "noHigh": [],
+   "adaptive": [
+    89.0875,
+    0.0,
+    0.0,
+    2555.0,
+    0.0,
+    0.0,
+    584.0
+   ],
+   "reuse": false,
+   "rawDataBytes": 37456591,
+   "hostCounts": [
+    61,
+    61
+   ]
+  },
+  {
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "run": "PZL64B10333",
+   "arm": "B",
+   "sourceRunId": "runtime-20270101-205120",
+   "buildId": "52c0d79acbc8d3ad68946f1447284c04e7b6809476a9e86ae5e3a7a976547f0f",
+   "spawn": "b83f20de875bc0db554f15e9ecf72ada3e2f06466742bdb18e4c28a727156f74",
+   "n": 64,
+   "scenario": "fixed90",
+   "gates": {
+    "NEXT_FRESH_VISUAL": 587,
+    "NEXT_OLDER_ATTACK_WAITER": 1720,
+    "NEXT_START": 94,
+    "FIRST_OLDER_ATTACK_WAITER": 4065,
+    "FIRST_FRESH_VISUAL": 481,
+    "NEXT_ATTACK_CAPACITY": 1325,
+    "FIRST_ATTACK_CAPACITY": 669,
+    "FIRST_START": 35,
+    "NEXT_COOLDOWN": 6381
+   },
+   "begins": 129,
+   "attackers": 35,
+   "repeats": 94,
+   "afterGoal": 19,
+   "histogram": {
+    "2": 2,
+    "3": 5,
+    "4": 2,
+    "6": 3,
+    "10": 2,
+    "1": 16,
+    "7": 4,
+    "20": 1
+   },
+   "hits": 126,
+   "unique": 33,
+   "goalUpdates": 36,
+   "goalSurvivors": 16,
+   "minRepeat": 1.1999999999999886,
+   "rawHash": "c645bb29db241621d3e835799fbdc7ca3aa4950f1f256b9e7794e5bf52e272dc",
+   "server": [
+    16.5454,
+    32.0885,
+    33.1968
+   ],
+   "client": [
+    10.0,
+    16.0,
+    16.0
+   ],
+   "cpu": [
+    286.119,
+    1545.641
+   ],
+   "common": {
+    "window": [
+     40.77927407977743,
+     70.7133
+    ],
+    "ticks": 1497,
+    "ms": [
+     16.5415,
+     31.9777,
+     33.1999
+    ],
+    "rxWindow": [
+     40.4434,
+     70.7453
+    ],
+    "receivers": [
+     64,
+     64
+    ],
+    "physics": 31084,
+    "anim": 31084,
+    "hits": 44,
+    "unique": 17,
+    "sampleMetres": 578.23,
+    "observedAgentSec": 1443.73,
+    "LPush": 0.9108,
+    "LContact": 0.6051,
+    "LCalls": 17.387,
+    "LSolves": 16.6611,
+    "PAccept": 15.1076,
+    "PNoXZ": 1.5535
+   },
+   "missed": 0,
+   "dup": 0,
+   "dead": 20,
+   "replacement": 20,
+   "lastHit": 89.096,
+   "micro103": {
+    "eligible": 329,
+    "used": 329,
+    "open": 229,
+    "checked": 7,
+    "wall": 0,
+    "foot": 0
+   },
+   "cost40": {
+    "LPush": 0.9216,
+    "LContact": 0.6126,
+    "LFeet": 0.2212,
+    "LWall": 0.1733,
+    "LCalls": 17.54,
+    "LSolves": 16.8013,
+    "PAccept": 15.2407,
+    "PBlocked": 1.398,
+    "LNear": 1.918,
+    "PNoXZ": 1.5607,
+    "PNoXZTicks": 0.1428,
+    "PSmall": 0.1073,
+    "PSmallTicks": 0.0052,
+    "PZeroFall": 0.0
+   },
+   "pushSums": [
+    1438.535,
+    1368.254
+   ],
+   "fixedLow": 0,
+   "forward": 2.44252,
+   "entry": {
+    "20": [
+     64,
+     5.365
+    ],
+    "2": [
+     56,
+     29.861
+    ]
+   },
+   "contact": {
+    "LPush": 0.9216,
+    "LCalls": 17.54,
+    "LContact": 0.6126,
+    "LSolves": 16.8013
+   },
+   "high": 0,
+   "terminals": {
+    "FOLLOW": 44,
+    "DEAD": 20
+   },
+   "failures": {},
+   "fallAudit": {},
+   "unresolved": [],
+   "finalOther": {},
+   "noHigh": [],
+   "adaptive": [
+    89.9377,
+    0.0,
+    0.0,
+    2186.0,
+    0.0,
+    0.0,
+    1458.0
+   ],
+   "reuse": false,
+   "rawDataBytes": 36801792,
+   "hostCounts": [
+    64,
+    64
+   ]
+  },
+  {
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "run": "PZL1000B10354",
+   "arm": "A",
+   "sourceRunId": "runtime-20270101-205425",
+   "buildId": "6bc003c992851c2822cbb081d77b2beb69ebf314d5581aa558becace8cb4a22b",
+   "spawn": "721ba0a52c505fa7c8aaa6b96ec57ebaea5393372c261c4b66e71368cb9ae347",
+   "n": 1000,
+   "scenario": "fixed90",
+   "gates": {
+    "NEXT_FRESH_VISUAL": 9838,
+    "NEXT_OLDER_ATTACK_WAITER": 1294,
+    "NEXT_START": 5,
+    "FIRST_OLDER_ATTACK_WAITER": 32904,
+    "FIRST_FRESH_VISUAL": 366,
+    "NEXT_ATTACK_CAPACITY": 58,
+    "FIRST_ATTACK_CAPACITY": 620,
+    "FIRST_START": 57,
+    "NEXT_COOLDOWN": 519
+   },
+   "begins": 62,
+   "attackers": 57,
+   "repeats": 5,
+   "afterGoal": 5,
+   "histogram": {
+    "1": 52,
+    "2": 5
+   },
+   "hits": 61,
+   "unique": 57,
+   "goalUpdates": 57,
+   "goalSurvivors": 37,
+   "minRepeat": 3.155999999999999,
+   "rawHash": "b4ad5b9080fdbd060448e42fe9dbc986238a9170cbcf50af7c49d208d183d35d",
+   "server": [
+    129.3847,
+    175.5586,
+    190.0221
+   ],
+   "client": [
+    18.0,
+    37.0,
+    40.0
+   ],
+   "cpu": [
+    997.136,
+    1602.187
+   ],
+   "common": {
+    "window": [
+     40.66914009219921,
+     70.6289
+    ],
+    "ticks": 201,
+    "ms": [
+     146.7751,
+     183.2782,
+     192.9601
+    ],
+    "rxWindow": [
+     40.7549,
+     70.9179
+    ],
+    "receivers": [
+     235,
+     280
+    ],
+    "physics": 50309,
+    "anim": 50309,
+    "hits": 17,
+    "unique": 16,
+    "sampleMetres": 4599.41,
+    "observedAgentSec": 28743.51,
+    "LPush": 48.2292,
+    "LContact": 31.2036,
+    "LCalls": 952.5,
+    "LSolves": 934.425,
+    "PAccept": 908.675,
+    "PNoXZ": 25.75
+   },
+   "missed": 0,
+   "dup": 0,
+   "dead": 20,
+   "replacement": 20,
+   "lastHit": 90.016,
+   "micro103": {
+    "eligible": 96356,
+    "used": 0,
+    "open": 0,
+    "checked": 0,
+    "wall": 0,
+    "foot": 0
+   },
+   "cost40": {
+    "LPush": 48.084,
+    "LContact": 31.1018,
+    "LFeet": 13.893,
+    "LWall": 6.7561,
+    "LCalls": 949.535,
+    "LSolves": 931.575,
+    "PAccept": 906.1,
+    "PBlocked": 13.74,
+    "LNear": 44.5,
+    "PNoXZ": 25.475,
+    "PNoXZTicks": 3.0222,
+    "PSmall": 0.96,
+    "PSmallTicks": 0.0387,
+    "PZeroFall": 0.0
+   },
+   "pushSums": [
+    7205.476,
+    7077.53
+   ],
+   "fixedLow": 658,
+   "forward": 0.490891156462585,
+   "entry": {
+    "20": [
+     944,
+     30.325
+    ],
+    "2": [
+     133,
+     80.192
+    ]
+   },
+   "contact": {
+    "LPush": 48.084,
+    "LCalls": 949.535,
+    "LContact": 31.1018,
+    "LSolves": 931.575
+   },
+   "high": 0,
+   "terminals": {
+    "FOLLOW": 980,
+    "DEAD": 20
+   },
+   "failures": {},
+   "fallAudit": {},
+   "unresolved": [],
+   "finalOther": {},
+   "noHigh": [],
+   "adaptive": [
+    90.1328,
+    0.0,
+    0.0,
+    334804.0,
+    0.0,
+    0.0,
+    320953.0
+   ],
+   "reuse": false,
+   "rawDataBytes": 287951106,
+   "hostCounts": [
+    235,
+    280
+   ],
+   "matched69": {
+    "n": 870,
+    "low": 650,
+    "forward": 0.4898,
+    "perRun": 882
+   },
+   "followup": {
+    "n": 870,
+    "meanRadius": [
+     62.8573,
+     17.2397,
+     13.5836,
+     13.1866
+    ],
+    "unreached20": 57,
+    "unreached8": 719
+   }
+  },
+  {
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "run": "PZL1000B10357",
+   "arm": "B",
+   "sourceRunId": "runtime-20270101-205721",
+   "buildId": "900a43686cd2984ded6b050988cf349d7a2675f3324e5fdccd4f412258c3f779",
+   "spawn": "721ba0a52c505fa7c8aaa6b96ec57ebaea5393372c261c4b66e71368cb9ae347",
+   "n": 1000,
+   "scenario": "fixed90",
+   "gates": {
+    "NEXT_FRESH_VISUAL": 10511,
+    "NEXT_OLDER_ATTACK_WAITER": 1038,
+    "NEXT_START": 5,
+    "FIRST_OLDER_ATTACK_WAITER": 33015,
+    "FIRST_FRESH_VISUAL": 321,
+    "NEXT_ATTACK_CAPACITY": 63,
+    "FIRST_ATTACK_CAPACITY": 649,
+    "FIRST_START": 60,
+    "NEXT_COOLDOWN": 528
+   },
+   "begins": 65,
+   "attackers": 60,
+   "repeats": 5,
+   "afterGoal": 5,
+   "histogram": {
+    "1": 55,
+    "2": 5
+   },
+   "hits": 61,
+   "unique": 57,
+   "goalUpdates": 63,
+   "goalSurvivors": 43,
+   "minRepeat": 5.835000000000008,
+   "rawHash": "919714b307b5589ec1af863faeb98f1c242e75b76b08f13fe20627ce33a60122",
+   "server": [
+    123.5313,
+    164.4918,
+    173.848
+   ],
+   "client": [
+    18.0,
+    37.0,
+    41.0
+   ],
+   "cpu": [
+    985.151,
+    1626.865
+   ],
+   "common": {
+    "window": [
+     40.57014154214245,
+     70.5219
+    ],
+    "ticks": 220,
+    "ms": [
+     134.7449,
+     162.4662,
+     168.0662
+    ],
+    "rxWindow": [
+     40.7589,
+     70.8119
+    ],
+    "receivers": [
+     236,
+     284
+    ],
+    "physics": 55262,
+    "anim": 55262,
+    "hits": 18,
+    "unique": 16,
+    "sampleMetres": 4758.02,
+    "observedAgentSec": 28606.17,
+    "LPush": 44.7111,
+    "LContact": 28.0884,
+    "LCalls": 954.4155,
+    "LSolves": 936.0868,
+    "PAccept": 920.9132,
+    "PNoXZ": 15.1735
+   },
+   "missed": 0,
+   "dup": 0,
+   "dead": 20,
+   "replacement": 20,
+   "lastHit": 89.659,
+   "micro103": {
+    "eligible": 96640,
+    "used": 96640,
+    "open": 94105,
+    "checked": 2944,
+    "wall": 0,
+    "foot": 0
+   },
+   "cost40": {
+    "LPush": 44.7188,
+    "LContact": 28.1042,
+    "LFeet": 11.8692,
+    "LWall": 6.5786,
+    "LCalls": 952.8219,
+    "LSolves": 934.4658,
+    "PAccept": 919.4475,
+    "PBlocked": 9.3288,
+    "LNear": 32.4566,
+    "PNoXZ": 15.0183,
+    "PNoXZTicks": 1.8956,
+    "PSmall": 1.032,
+    "PSmallTicks": 0.0398,
+    "PZeroFall": 0.0
+   },
+   "pushSums": [
+    7642.881,
+    7523.455
+   ],
+   "fixedLow": 676,
+   "forward": 0.4257892290249433,
+   "entry": {
+    "20": [
+     935,
+     30.335
+    ],
+    "2": [
+     151,
+     79.564
+    ]
+   },
+   "contact": {
+    "LPush": 44.7188,
+    "LCalls": 952.8219,
+    "LContact": 28.1042,
+    "LSolves": 934.4658
+   },
+   "high": 0,
+   "terminals": {
+    "FOLLOW": 980,
+    "DEAD": 20
+   },
+   "failures": {},
+   "fallAudit": {},
+   "unresolved": [],
+   "finalOther": {},
+   "noHigh": [],
+   "adaptive": [
+    89.16,
+    0.0,
+    0.0,
+    349408.0,
+    0.0,
+    0.0,
+    335639.0
+   ],
+   "reuse": false,
+   "rawDataBytes": 290224378,
+   "hostCounts": [
+    236,
+    284
+   ],
+   "matched69": {
+    "n": 870,
+    "low": 670,
+    "forward": 0.4232,
+    "perRun": 882
+   },
+   "followup": {
+    "n": 870,
+    "meanRadius": [
+     62.8576,
+     17.0386,
+     13.4334,
+     13.1342
+    ],
+    "unreached20": 65,
+    "unreached8": 713
+   }
+  },
+  {
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "run": "PZL1000B10359",
+   "arm": "A",
+   "sourceRunId": "runtime-20270101-210319",
+   "buildId": "6bc003c992851c2822cbb081d77b2beb69ebf314d5581aa558becace8cb4a22b",
+   "spawn": "721ba0a52c505fa7c8aaa6b96ec57ebaea5393372c261c4b66e71368cb9ae347",
+   "n": 1000,
+   "scenario": "fixed90",
+   "gates": {
+    "NEXT_FRESH_VISUAL": 9679,
+    "NEXT_OLDER_ATTACK_WAITER": 1479,
+    "NEXT_START": 3,
+    "FIRST_OLDER_ATTACK_WAITER": 32045,
+    "FIRST_FRESH_VISUAL": 296,
+    "NEXT_ATTACK_CAPACITY": 44,
+    "FIRST_ATTACK_CAPACITY": 638,
+    "FIRST_START": 58,
+    "NEXT_COOLDOWN": 549
+   },
+   "begins": 61,
+   "attackers": 58,
+   "repeats": 3,
+   "afterGoal": 2,
+   "histogram": {
+    "1": 56,
+    "3": 1,
+    "2": 1
+   },
+   "hits": 60,
+   "unique": 57,
+   "goalUpdates": 64,
+   "goalSurvivors": 44,
+   "minRepeat": 5.725999999999999,
+   "rawHash": "5db7cb3b0a373ea7e10fd98554a74f2a76e77ee7369059254f25eccbcbb740e0",
+   "server": [
+    127.551,
+    183.0708,
+    197.5404
+   ],
+   "client": [
+    16.0,
+    34.0,
+    39.0
+   ],
+   "cpu": [
+    985.779,
+    1704.037
+   ],
+   "common": {
+    "window": [
+     40.61803085228202,
+     70.5501
+    ],
+    "ticks": 201,
+    "ms": [
+     147.0436,
+     186.5569,
+     204.0743
+    ],
+    "rxWindow": [
+     40.571,
+     70.7131
+    ],
+    "receivers": [
+     238,
+     282
+    ],
+    "physics": 50941,
+    "anim": 50941,
+    "hits": 15,
+    "unique": 14,
+    "sampleMetres": 4259.16,
+    "observedAgentSec": 27620.15,
+    "LPush": 48.6944,
+    "LContact": 31.4334,
+    "LCalls": 954.275,
+    "LSolves": 934.125,
+    "PAccept": 912.19,
+    "PNoXZ": 21.935
+   },
+   "missed": 0,
+   "dup": 0,
+   "dead": 20,
+   "replacement": 20,
+   "lastHit": 89.942,
+   "micro103": {
+    "eligible": 76025,
+    "used": 0,
+    "open": 0,
+    "checked": 0,
+    "wall": 0,
+    "foot": 0
+   },
+   "cost40": {
+    "LPush": 48.5508,
+    "LContact": 31.3288,
+    "LFeet": 14.0468,
+    "LWall": 6.9254,
+    "LCalls": 952.11,
+    "LSolves": 931.96,
+    "PAccept": 909.95,
+    "PBlocked": 11.815,
+    "LNear": 39.93,
+    "PNoXZ": 22.01,
+    "PNoXZTicks": 2.6759,
+    "PSmall": 1.06,
+    "PSmallTicks": 0.0516,
+    "PZeroFall": 0.0
+   },
+   "pushSums": [
+    7426.449,
+    7310.553
+   ],
+   "fixedLow": 588,
+   "forward": 0.5485171201814059,
+   "entry": {
+    "20": [
+     964,
+     29.968
+    ],
+    "2": [
+     145,
+     79.814
+    ]
+   },
+   "contact": {
+    "LPush": 48.5508,
+    "LCalls": 952.11,
+    "LContact": 31.3288,
+    "LSolves": 931.96
+   },
+   "high": 0,
+   "terminals": {
+    "FOLLOW": 980,
+    "DEAD": 20
+   },
+   "failures": {},
+   "fallAudit": {},
+   "unresolved": [],
+   "finalOther": {},
+   "noHigh": [],
+   "adaptive": [
+    90.062,
+    0.0,
+    0.0,
+    333463.0,
+    0.0,
+    0.0,
+    320045.0
+   ],
+   "reuse": false,
+   "rawDataBytes": 269112863,
+   "hostCounts": [
+    238,
+    282
+   ],
+   "matched69": {
+    "n": 870,
+    "low": 580,
+    "forward": 0.5493,
+    "perRun": 882
+   },
+   "followup": {
+    "n": 870,
+    "meanRadius": [
+     62.9474,
+     17.1734,
+     13.4545,
+     13.018
+    ],
+    "unreached20": 36,
+    "unreached8": 718
+   }
+  },
+  {
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "run": "PZL1000B10358",
+   "arm": "B",
+   "sourceRunId": "runtime-20270101-210022",
+   "buildId": "900a43686cd2984ded6b050988cf349d7a2675f3324e5fdccd4f412258c3f779",
+   "spawn": "721ba0a52c505fa7c8aaa6b96ec57ebaea5393372c261c4b66e71368cb9ae347",
+   "n": 1000,
+   "scenario": "fixed90",
+   "gates": {
+    "NEXT_FRESH_VISUAL": 9063,
+    "NEXT_OLDER_ATTACK_WAITER": 1180,
+    "NEXT_START": 3,
+    "FIRST_OLDER_ATTACK_WAITER": 32342,
+    "FIRST_FRESH_VISUAL": 304,
+    "NEXT_ATTACK_CAPACITY": 68,
+    "FIRST_ATTACK_CAPACITY": 620,
+    "FIRST_START": 58,
+    "NEXT_COOLDOWN": 500
+   },
+   "begins": 61,
+   "attackers": 58,
+   "repeats": 3,
+   "afterGoal": 3,
+   "histogram": {
+    "1": 55,
+    "2": 3
+   },
+   "hits": 60,
+   "unique": 57,
+   "goalUpdates": 61,
+   "goalSurvivors": 41,
+   "minRepeat": 14.912999999999997,
+   "rawHash": "447a48d1af389d8fb6c4b403549398a25d95d02ffd15d5ffabd4f7bddb0c6804",
+   "server": [
+    129.5408,
+    175.523,
+    192.6352
+   ],
+   "client": [
+    17.0,
+    36.0,
+    39.0
+   ],
+   "cpu": [
+    992.638,
+    1616.312
+   ],
+   "common": {
+    "window": [
+     40.60746327611173,
+     70.469
+    ],
+    "ticks": 198,
+    "ms": [
+     148.9155,
+     185.47,
+     196.0673
+    ],
+    "rxWindow": [
+     40.864,
+     70.9421
+    ],
+    "receivers": [
+     239,
+     279
+    ],
+    "physics": 49578,
+    "anim": 49578,
+    "hits": 16,
+    "unique": 16,
+    "sampleMetres": 4511.97,
+    "observedAgentSec": 28658.39,
+    "LPush": 48.459,
+    "LContact": 30.9475,
+    "LCalls": 952.0812,
+    "LSolves": 935.8477,
+    "PAccept": 912.8579,
+    "PNoXZ": 22.9898
+   },
+   "missed": 0,
+   "dup": 0,
+   "dead": 20,
+   "replacement": 20,
+   "lastHit": 89.805,
+   "micro103": {
+    "eligible": 96241,
+    "used": 96241,
+    "open": 94868,
+    "checked": 2993,
+    "wall": 0,
+    "foot": 0
+   },
+   "cost40": {
+    "LPush": 48.4756,
+    "LContact": 30.9906,
+    "LFeet": 13.2421,
+    "LWall": 6.9451,
+    "LCalls": 949.8528,
+    "LSolves": 933.6345,
+    "PAccept": 911.1015,
+    "PBlocked": 14.2132,
+    "LNear": 41.132,
+    "PNoXZ": 22.533,
+    "PNoXZTicks": 3.0772,
+    "PSmall": 1.0102,
+    "PSmallTicks": 0.0423,
+    "PZeroFall": 0.0
+   },
+   "pushSums": [
+    7044.614,
+    6912.225
+   ],
+   "fixedLow": 682,
+   "forward": 0.387146485260771,
+   "entry": {
+    "20": [
+     941,
+     30.69
+    ],
+    "2": [
+     134,
+     80.168
+    ]
+   },
+   "contact": {
+    "LPush": 48.4756,
+    "LCalls": 949.8528,
+    "LContact": 30.9906,
+    "LSolves": 933.6345
+   },
+   "high": 0,
+   "terminals": {
+    "FOLLOW": 980,
+    "DEAD": 20
+   },
+   "failures": {},
+   "fallAudit": {},
+   "unresolved": [],
+   "finalOther": {},
+   "noHigh": [],
+   "adaptive": [
+    89.627,
+    0.0,
+    0.0,
+    333318.0,
+    0.0,
+    0.0,
+    321523.0
+   ],
+   "reuse": false,
+   "rawDataBytes": 284289416,
+   "hostCounts": [
+    239,
+    279
+   ],
+   "matched69": {
+    "n": 870,
+    "low": 678,
+    "forward": 0.3828,
+    "perRun": 882
+   },
+   "followup": {
+    "n": 870,
+    "meanRadius": [
+     62.9471,
+     17.2495,
+     13.5423,
+     13.2467
+    ],
+    "unreached20": 62,
+    "unreached8": 723
+   }
+  }
+ ],
+ "motion": {
+  "total": {
+   "count": 1000,
+   "active": 879,
+   "N": 128840.0,
+   "Hold": 116551.0,
+   "Idle": 117701.0,
+   "Coast": 1992.0,
+   "Against": 9136.0,
+   "Accept": 122769.0,
+   "Solves": 126009.0,
+   "Time": 61152550.0,
+   "THold": 56577116.0,
+   "TCoast": 628822.0,
+   "TAgainst": 3389655.0,
+   "TSmall": 35043344.0,
+   "Small": 70895.0,
+   "Push": 1009.40373,
+   "Drive": 857.45938,
+   "Combined": 1499.59021,
+   "Cancel": 367.27279,
+   "PushX": 4.43263,
+   "PushZ": 2.5215,
+   "PushIn": -164.10405,
+   "DriveIn": 524.60574,
+   "ForceSum": 12559079.461,
+   "HeldDistance": 766.42565,
+   "netPush": 819.21644
+  },
+  "other": {
+   "count": 118,
+   "active": 0,
+   "N": 0.0,
+   "Hold": 0.0,
+   "Idle": 0.0,
+   "Coast": 0.0,
+   "Against": 0.0,
+   "Accept": 0.0,
+   "Solves": 0.0,
+   "Time": 0.0,
+   "THold": 0.0,
+   "TCoast": 0.0,
+   "TAgainst": 0.0,
+   "TSmall": 0.0,
+   "Small": 0.0,
+   "Push": 0.0,
+   "Drive": 0.0,
+   "Combined": 0.0,
+   "Cancel": 0.0,
+   "PushX": 0.0,
+   "PushZ": 0.0,
+   "PushIn": 0.0,
+   "DriveIn": 0.0,
+   "ForceSum": 0.0,
+   "HeldDistance": 0.0,
+   "netPush": 0.0
+  },
+  "belt": {
+   "count": 531,
+   "active": 529,
+   "N": 77702.0,
+   "Hold": 69697.0,
+   "Idle": 70632.0,
+   "Coast": 1486.0,
+   "Against": 5754.0,
+   "Accept": 74347.0,
+   "Solves": 75845.0,
+   "Time": 35664935.0,
+   "THold": 32979594.0,
+   "TCoast": 421372.0,
+   "TAgainst": 1943261.0,
+   "TSmall": 21110660.0,
+   "Small": 44790.0,
+   "Push": 549.83994,
+   "Drive": 440.81647,
+   "Combined": 770.07331,
+   "Cancel": 220.58298,
+   "PushX": -3.11966,
+   "PushZ": -84.30078,
+   "PushIn": -28.17077,
+   "DriveIn": 277.40004,
+   "ForceSum": 6472308.104,
+   "HeldDistance": 400.63172,
+   "netPush": 431.01361
+  },
+  "near": {
+   "count": 142,
+   "active": 142,
+   "N": 20512.0,
+   "Hold": 18822.0,
+   "Idle": 18984.0,
+   "Coast": 376.0,
+   "Against": 1057.0,
+   "Accept": 17901.0,
+   "Solves": 19560.0,
+   "Time": 12411096.0,
+   "THold": 11419232.0,
+   "TCoast": 175462.0,
+   "TAgainst": 629097.0,
+   "TSmall": 8685373.0,
+   "Small": 14304.0,
+   "Push": 101.87058,
+   "Drive": 122.40279,
+   "Combined": 193.7019,
+   "Cancel": 30.57151,
+   "PushX": 6.02932,
+   "PushZ": -27.45215,
+   "PushIn": 20.04709,
+   "DriveIn": 19.74103,
+   "ForceSum": 1795987.987,
+   "HeldDistance": 76.94038,
+   "netPush": 78.76208
+  },
+  "outer": {
+   "count": 209,
+   "active": 208,
+   "N": 30626.0,
+   "Hold": 28032.0,
+   "Idle": 28085.0,
+   "Coast": 130.0,
+   "Against": 2325.0,
+   "Accept": 30521.0,
+   "Solves": 30604.0,
+   "Time": 13076519.0,
+   "THold": 12178290.0,
+   "TCoast": 31988.0,
+   "TAgainst": 817297.0,
+   "TSmall": 5247311.0,
+   "Small": 11801.0,
+   "Push": 357.69321,
+   "Drive": 294.24012,
+   "Combined": 535.81501,
+   "Cancel": 116.1183,
+   "PushX": 1.52296,
+   "PushZ": 114.27443,
+   "PushIn": -155.98037,
+   "DriveIn": 227.46467,
+   "ForceSum": 4290783.37,
+   "HeldDistance": 288.85355,
+   "netPush": 309.44075
+  }
+ },
+ "cpuOrder": [
+  "server",
+  "client"
+ ],
+ "diff": "--- 10332\n+++ 10333\n@@ -2687 +2687 @@\n-            w3600.Micro103=false && qualifies103;\n+            w3600.Micro103=true && qualifies103;\n--- 10354\n+++ 10357\n@@ -2687 +2687 @@\n-            w3600.Micro103=false && qualifies103;\n+            w3600.Micro103=true && qualifies103;\n--- 10359\n+++ 10358\n@@ -2687 +2687 @@\n-            w3600.Micro103=false && qualifies103;\n+            w3600.Micro103=true && qualifies103;\n"
+}
