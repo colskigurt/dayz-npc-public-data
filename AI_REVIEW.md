@@ -1,7 +1,7 @@
-# 중간층 물리 비용과 전투 처리량
+# 초기 수신기와 전열 전환 비용
 
-1,000개체 한 쌍에서 접촉 33.02→27.02ms/틱, 2m 진입 143→130. 서버 CPU/초 감소 미확인. 기준판 클라이언트 오류 3건으로 반복 보류. 두 후보 미채택.
+1,000개체 초기 2초 추가 생성 96→5. 8956 후보와 8957 기준에서 서버 CPU/틱 150.90 대 146.97ms. 지속 비용 개선 미입증, 미채택.
 
-[비교 보고서](reports/operations/pzl-stride-volume-20270102.md) · [실행별 측정값](data/pzl-stride-volume-20270102.json) · [이전 조사](reports/operations/pzl-mid7800-20270101.md)
+[시험 보고서](reports/operations/pzl-host-start-20270102.md) · [측정값](data/pzl-host-start-20270102.json) · [이전 물리 비교](reports/operations/pzl-stride-volume-20270102.md)
 
-다음 과제는 기준판 초기 클라이언트 오류 원인 분리다. 10쌍 비교와 1,000개체 이동 전투·고저차는 미검증이다.
+무장 피격, 표시 품질, 동일 작업량 CPU와 반복 안정성은 미확인이다.
