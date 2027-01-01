@@ -1,0 +1,187 @@
+{
+ "summary": "64마리 고정 90초 각 1회. 보류 목표를 기존 지지 검사로 갱신한 뒤 재공격 0→110회, 명중 36→141회. 명중 참여 36→31명, 서버 CPU 218→285ms/초. 진단 성공, 성능 미채택.",
+ "rows": [
+  {
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "run": "PZL64B9832",
+   "arm": "A",
+   "sourceRunId": "runtime-20270101-194236",
+   "buildId": "7896f0f88c4b4c5044a13a484a7ca7c4f18f4dd26f3cb95e09d32eca444af914",
+   "spawn": "b83f20de875bc0db554f15e9ecf72ada3e2f06466742bdb18e4c28a727156f74",
+   "n": 64,
+   "scenario": "fixed90",
+   "gates": {
+    "FIRST_FRESH_VISUAL": 737,
+    "FIRST_OLDER_ATTACK_WAITER": 867,
+    "FIRST_ATTACK_CAPACITY": 340,
+    "FIRST_START": 36,
+    "NEXT_COOLDOWN": 1191,
+    "NEXT_PENDING_GOAL": 6895
+   },
+   "begins": 36,
+   "attackers": 36,
+   "repeats": 0,
+   "afterGoal": 0,
+   "histogram": {
+    "1": 36
+   },
+   "hits": 36,
+   "unique": 36,
+   "goalUpdates": 20,
+   "goalSurvivors": 0,
+   "minRepeat": null,
+   "rawHash": "381e581a929431ce8c06257bb246cd7938991521af3b248bbaf5b706a896263b",
+   "server": [
+    16.2702,
+    32.0185,
+    32.8408
+   ],
+   "client": [
+    10.0,
+    16.0,
+    17.0
+   ],
+   "cpu": [
+    218.13,
+    1451.922
+   ],
+   "common": {
+    "window": [
+     40.684956908864095,
+     70.5912
+    ],
+    "ticks": 1496,
+    "ms": [
+     16.2261,
+     32.1022,
+     32.89
+    ],
+    "rxWindow": [
+     40.5855,
+     71.0512
+    ],
+    "receivers": [
+     62,
+     62
+    ],
+    "physics": 30007,
+    "anim": 30007,
+    "hits": 12,
+    "unique": 12,
+    "sampleMetres": 491.73,
+    "observedAgentSec": 1450.64,
+    "LPush": 0.7433,
+    "LContact": 0.4771,
+    "LCalls": 15.996,
+    "LSolves": 15.4314,
+    "PAccept": 15.0495,
+    "PNoXZ": 0.3819
+   },
+   "missed": 0,
+   "dup": 0,
+   "dead": 20,
+   "replacement": 20,
+   "lastHit": 73.398
+  },
+  {
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "run": "PZL64B9932",
+   "arm": "B",
+   "sourceRunId": "runtime-20270101-194538",
+   "buildId": "ff55dfecd1bf98ca286551af7ca9d5584857abc069b97faffb8bb29408c22348",
+   "spawn": "b83f20de875bc0db554f15e9ecf72ada3e2f06466742bdb18e4c28a727156f74",
+   "n": 64,
+   "scenario": "fixed90",
+   "gates": {
+    "NEXT_FRESH_VISUAL": 565,
+    "NEXT_OLDER_ATTACK_WAITER": 2518,
+    "NEXT_START": 110,
+    "FIRST_OLDER_ATTACK_WAITER": 5444,
+    "FIRST_FRESH_VISUAL": 745,
+    "NEXT_ATTACK_CAPACITY": 2136,
+    "FIRST_ATTACK_CAPACITY": 1407,
+    "FIRST_START": 34,
+    "NEXT_COOLDOWN": 7289
+   },
+   "begins": 144,
+   "attackers": 34,
+   "repeats": 110,
+   "afterGoal": 22,
+   "histogram": {
+    "8": 3,
+    "2": 6,
+    "9": 2,
+    "6": 3,
+    "1": 12,
+    "5": 1,
+    "19": 1,
+    "4": 1,
+    "10": 1,
+    "3": 3,
+    "13": 1
+   },
+   "hits": 141,
+   "unique": 31,
+   "goalUpdates": 36,
+   "goalSurvivors": 16,
+   "minRepeat": 1.2070000000000078,
+   "rawHash": "d407819af2aaf1d0c758ad623e1d9cc748463a8739e77eab1275ae78cc0e43db",
+   "server": [
+    16.4177,
+    32.0178,
+    32.983
+   ],
+   "client": [
+    10.0,
+    16.0,
+    16.0
+   ],
+   "cpu": [
+    285.137,
+    1480.856
+   ],
+   "common": {
+    "window": [
+     40.78074346942473,
+     70.7183
+    ],
+    "ticks": 1497,
+    "ms": [
+     16.4177,
+     32.0304,
+     33.0156
+    ],
+    "rxWindow": [
+     40.4456,
+     70.8573
+    ],
+    "receivers": [
+     62,
+     62
+    ],
+    "physics": 29978,
+    "anim": 29978,
+    "hits": 49,
+    "unique": 15,
+    "sampleMetres": 613.25,
+    "observedAgentSec": 1448.51,
+    "LPush": 0.8348,
+    "LContact": 0.5554,
+    "LCalls": 16.5702,
+    "LSolves": 15.6176,
+    "PAccept": 14.3636,
+    "PNoXZ": 1.256
+   },
+   "missed": 0,
+   "dup": 0,
+   "dead": 20,
+   "replacement": 20,
+   "lastHit": 89.855
+  }
+ ],
+ "cpuOrder": [
+  "server",
+  "client"
+ ],
+ "diff": "--- \n+++ \n@@ -1363,0 +1364 @@\n+            if(Combat.Starts>0 && Traversal.PendingGoal)Traversal.Observe();\n"
+}
