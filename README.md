@@ -1,7 +1,7 @@
-# 1,000마리 고정 전투 10쌍 비교
+# 밀집 시 인식 집중과 서버 지연
 
-서버 p95 176.56→159.84ms, 접촉 32.70→25.01ms/틱. 초당 서버 CPU는 990.02→991.26ms. 전 구간 순전진은 비슷했으나 중간 이동량·저이동·전투 동등성 미확정으로 운영 반영 보류.
+9400 후보 위에서 직접 인식 시간 기준으로 다음 검사를 앞당겼다. 1,000 고정 한 쌍에서 직접 인식 p95 19.05→15.46ms, 서버 p95 157.53→158.97ms. 미채택.
 
-[시험 보고서](reports/operations/pzl-adaptive-pairs-20270102.md) · [측정값](data/pzl-adaptive-pairs-20270102.json) · [64마리 및 첫 두 쌍](reports/operations/pzl-adaptive-volume-20270102.md)
+[시험 보고서](reports/operations/pzl-sense-budget-20270102.md) · [측정값](data/pzl-sense-budget-20270102.json) · [이전 고정 10쌍](reports/operations/pzl-adaptive-pairs-20270102.md)
 
 무장 피격, 표시 품질, 동일 작업량 CPU와 반복 안정성은 미확인이다.
