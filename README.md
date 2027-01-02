@@ -1,7 +1,7 @@
-# 1,000마리 이동 전투에서 피격 수신기는 얼마나 갱신됐나
+# 밀침 중 몸통 충돌 검사 3회를 좁은 상자로 대조
 
-기존 두 실행 재분석. 마지막 150초에 전투 활성·공격 시작이 관측되지 않은 개체가 수신기 물리 갱신의 약 90%를 차지했다. CPU 점유율과 절감률은 미확인. 기존 후보 미채택.
+1,000마리 90초 관찰에서 빈 상자 69,604건과 기존 검사 208,812건 사이 충돌 누락 0건. 40~70초 예상 차이는 0.313ms/틱에 그쳤다. 기존 판정 유지, 미채택.
 
-[시험 보고서](reports/operations/pzl-receiver-audit-20270103.md) · [측정값](data/pzl-receiver-audit-20270103.json) · [10분 이동 전투 비교](reports/operations/pzl-moving-four-20270103.md)
+[시험 보고서](reports/operations/pzl-body-screen-20270103.md) · [측정값](data/pzl-body-screen-20270103.json) · [수신기 분석](reports/operations/pzl-receiver-audit-20270103.md)
 
-다음 작업은 피격 보존 조건과 기존 수신기 실험 대조다. 운영판 반영 없음.
+다음 작업은 접촉 외 밀침 비용 분리다. 운영판 반영 없음.
