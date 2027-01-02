@@ -1,0 +1,2166 @@
+{
+ "summary": "64마리 진단 3회. 1,000마리 기록에서 가져온 1,536개 위치의 6cm·3cm 빈 공간 판정이 일치했다. 실제 64마리 평지·밀집 출발에서 정밀 솔버와 3cm 후보의 승인 6,000건이 일치했다. 선별 비용을 포함한 국소 효과는 평지에서 손해, 밀집에서 이득이다. 실제 이동 적용 전이다.",
+ "rows": [
+  {
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "run": "PZL64B17132",
+   "arm": "diagnostic",
+   "sourceRunId": "runtime-20270102-104925",
+   "buildId": "d38785b65508cd26e51c4d2e65495581030e80ef1b8907a751a0452e81c14bb1",
+   "spawn": "b83f20de875bc0db554f15e9ecf72ada3e2f06466742bdb18e4c28a727156f74",
+   "n": 64,
+   "scenario": "fixed90",
+   "gates": {
+    "NEXT_FRESH_VISUAL": 615,
+    "NEXT_OLDER_ATTACK_WAITER": 1638,
+    "NEXT_START": 101,
+    "FIRST_OLDER_ATTACK_WAITER": 3421,
+    "FIRST_FRESH_VISUAL": 496,
+    "NEXT_ATTACK_CAPACITY": 1339,
+    "FIRST_ATTACK_CAPACITY": 1021,
+    "FIRST_START": 36,
+    "NEXT_COOLDOWN": 6724
+   },
+   "begins": 137,
+   "attackers": 36,
+   "repeats": 101,
+   "afterGoal": 22,
+   "histogram": {
+    "2": 6,
+    "3": 4,
+    "17": 1,
+    "9": 3,
+    "1": 14,
+    "4": 3,
+    "5": 1,
+    "12": 2,
+    "8": 1,
+    "6": 1
+   },
+   "hits": 134,
+   "unique": 34,
+   "goalUpdates": 36,
+   "goalSurvivors": 16,
+   "minRepeat": 1.2019999999999982,
+   "rawHash": "7d893fdad3d1019f9725914594485f2a5c9480fa25bb73193371f71924993f0e",
+   "server": [
+    16.735,
+    32.0169,
+    33.0538
+   ],
+   "client": [
+    10.0,
+    16.0,
+    16.0
+   ],
+   "cpu": [
+    332.449,
+    1493.626
+   ],
+   "common": {
+    "window": [
+     40.82123139580613,
+     70.7174
+    ],
+    "ticks": 1496,
+    "ms": [
+     16.7788,
+     32.0786,
+     33.0453
+    ],
+    "rxWindow": [
+     40.5004,
+     70.8864
+    ],
+    "receivers": [
+     63,
+     64
+    ],
+    "physics": 31135,
+    "anim": 31135,
+    "hits": 48,
+    "unique": 15,
+    "sampleMetres": 562.04,
+    "observedAgentSec": 1446.64,
+    "LPush": 0.9437,
+    "LContact": 0.6148,
+    "LCalls": 17.3077,
+    "LSolves": 16.1512,
+    "PAccept": 14.6194,
+    "PNoXZ": 1.5324
+   },
+   "missed": 0,
+   "dup": 0,
+   "dead": 20,
+   "replacement": 20,
+   "lastHit": 89.72,
+   "route": {
+    "frame": 4502.0,
+    "seconds": 90.0301,
+    "tried": 0.0,
+    "chosen": 0.0,
+    "rays": 0.0,
+    "sweeps": 0.0,
+    "probes": 0.0,
+    "ticks": 65653.0,
+    "query": 0.0,
+    "geometry": 0.0,
+    "miss": 0.0
+   },
+   "cost40": {
+    "LPush": 0.9521,
+    "LContact": 0.6207,
+    "LFeet": 0.2175,
+    "LWall": 0.1701,
+    "LCalls": 17.4053,
+    "LSolves": 16.262,
+    "PAccept": 14.696,
+    "PBlocked": 1.344,
+    "LNear": 2.068,
+    "PNoXZ": 1.5667,
+    "PNoXZTicks": 0.1588,
+    "PSmall": 0.1653,
+    "PSmallTicks": 0.0097,
+    "PZeroFall": 0.0
+   },
+   "pushSums": [
+    1381.719,
+    1309.637
+   ],
+   "fixedLow": 1,
+   "forward": 1.9755933333333333,
+   "entry": {
+    "20": [
+     64,
+     5.391
+    ],
+    "2": [
+     60,
+     28.724
+    ]
+   },
+   "contact": {
+    "LPush": 0.9521,
+    "LCalls": 17.4053,
+    "LContact": 0.6207,
+    "LSolves": 16.262
+   },
+   "high": 0,
+   "terminals": {
+    "FOLLOW": 44,
+    "DEAD": 20
+   },
+   "failures": {},
+   "fallAudit": {},
+   "unresolved": [],
+   "finalOther": {},
+   "noHigh": [],
+   "adaptive": [
+    89.17,
+    0.0,
+    0.0,
+    1467.0,
+    0.0,
+    0.0,
+    929.0
+   ],
+   "PAD124": [
+    1004.0,
+    839.0,
+    822.0,
+    0.0,
+    767.0,
+    34816.0,
+    3209.0,
+    0.0
+   ],
+   "UNION124": [
+    329.0,
+    304.0,
+    25.0,
+    0.0
+   ],
+   "pressure146": [
+    {
+     "core": 0.01313,
+     "reservation": 0.00246,
+     "volume": 0.01669,
+     "hull": 0.03416,
+     "floor": 0.00933,
+     "solve": 0.1556,
+     "approve": 0.0035,
+     "blank": 0.00015,
+     "attempts": 4.12,
+     "reservationN": 4.108,
+     "volumeN": 4.108,
+     "hullBlocked": 0.078,
+     "floorN": 4.03,
+     "solveN": 4.03,
+     "approveN": 3.75,
+     "LPush": 0.25108,
+     "LContact": 0.15192,
+     "LFeet": 0.05205,
+     "LWall": 0.0452,
+     "LCalls": 4.33,
+     "LSolves": 4.03,
+     "PAccept": 3.75,
+     "ticks": 500,
+     "fromT": 0.0,
+     "toT": 9.99556,
+     "outside": 0.0992,
+     "unassigned": 0.0162,
+     "probe157": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "core": 0.04693,
+     "reservation": 0.00731,
+     "volume": 0.02654,
+     "hull": 0.14553,
+     "floor": 0.03431,
+     "solve": 0.64771,
+     "approve": 0.01256,
+     "blank": 0.00063,
+     "attempts": 17.21558,
+     "reservationN": 16.89968,
+     "volumeN": 16.89968,
+     "hullBlocked": 0.20197,
+     "floorN": 16.69771,
+     "solveN": 16.69771,
+     "approveN": 15.01868,
+     "LPush": 0.97523,
+     "LContact": 0.63482,
+     "LFeet": 0.22469,
+     "LWall": 0.17615,
+     "LCalls": 17.90288,
+     "LSolves": 16.69771,
+     "PAccept": 15.01868,
+     "ticks": 3748,
+     "fromT": 10.0266,
+     "toT": 84.9895,
+     "outside": 0.3404,
+     "unassigned": 0.0543,
+     "probe157": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "core": 0.04643,
+     "reservation": 0.00728,
+     "volume": 0.0209,
+     "hull": 0.14451,
+     "floor": 0.03338,
+     "solve": 0.63348,
+     "approve": 0.01263,
+     "blank": 0.0006,
+     "attempts": 16.79067,
+     "reservationN": 16.52533,
+     "volumeN": 16.52533,
+     "hullBlocked": 0.26333,
+     "floorN": 16.262,
+     "solveN": 16.262,
+     "approveN": 14.696,
+     "LPush": 0.95214,
+     "LContact": 0.62069,
+     "LFeet": 0.21754,
+     "LWall": 0.17012,
+     "LCalls": 17.40533,
+     "LSolves": 16.262,
+     "PAccept": 14.696,
+     "ticks": 1500,
+     "fromT": 40.0034,
+     "toT": 69.9974,
+     "outside": 0.3315,
+     "unassigned": 0.0535,
+     "probe157": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "core": 0.04163,
+     "reservation": 0.00654,
+     "volume": 0.01661,
+     "hull": 0.13253,
+     "floor": 0.03167,
+     "solve": 0.56868,
+     "approve": 0.01121,
+     "blank": 0.00056,
+     "attempts": 15.27941,
+     "reservationN": 15.05481,
+     "volumeN": 15.05481,
+     "hullBlocked": 0.06684,
+     "floorN": 14.98797,
+     "solveN": 14.98797,
+     "approveN": 13.69652,
+     "LPush": 0.85588,
+     "LContact": 0.55726,
+     "LFeet": 0.1978,
+     "LWall": 0.16304,
+     "LCalls": 16.03209,
+     "LSolves": 14.98797,
+     "PAccept": 13.69652,
+     "ticks": 748,
+     "fromT": 70.0284,
+     "toT": 84.9895,
+     "outside": 0.2986,
+     "unassigned": 0.047,
+     "probe157": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "reuse": false,
+   "probe157": [
+    4501,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gate161": {
+    "ticks": 4502,
+    "peak": 11,
+    "requests": 6232,
+    "trigger": 0,
+    "active": 0,
+    "on": 0
+   }
+  },
+  {
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "run": "PZL64B17233",
+   "arm": "dual-read",
+   "sourceRunId": "runtime-20270102-105305",
+   "buildId": "4f722574bbfb340c4a1cb30e75f4bb21277eec90711aa7620a58494fdb129289",
+   "spawn": "b83f20de875bc0db554f15e9ecf72ada3e2f06466742bdb18e4c28a727156f74",
+   "n": 64,
+   "scenario": "fixed90",
+   "gates": {
+    "NEXT_FRESH_VISUAL": 688,
+    "NEXT_OLDER_ATTACK_WAITER": 2641,
+    "NEXT_START": 108,
+    "FIRST_OLDER_ATTACK_WAITER": 5913,
+    "FIRST_FRESH_VISUAL": 527,
+    "NEXT_ATTACK_CAPACITY": 1855,
+    "FIRST_ATTACK_CAPACITY": 927,
+    "FIRST_START": 36,
+    "NEXT_COOLDOWN": 7137
+   },
+   "begins": 144,
+   "attackers": 36,
+   "repeats": 108,
+   "afterGoal": 25,
+   "histogram": {
+    "6": 3,
+    "3": 4,
+    "10": 3,
+    "7": 3,
+    "4": 6,
+    "5": 1,
+    "1": 11,
+    "2": 3,
+    "9": 1,
+    "8": 1
+   },
+   "hits": 141,
+   "unique": 34,
+   "goalUpdates": 36,
+   "goalSurvivors": 16,
+   "minRepeat": 1.2000000000000028,
+   "rawHash": "352063beb0bed8b34659fef493ecea2f178e7c843a5280147809c180692dbc62",
+   "server": [
+    16.4735,
+    32.2542,
+    33.2591
+   ],
+   "client": [
+    10.0,
+    16.0,
+    16.0
+   ],
+   "cpu": [
+    304.732,
+    1345.283
+   ],
+   "common": {
+    "window": [
+     40.84184620515248,
+     70.7572
+    ],
+    "ticks": 1496,
+    "ms": [
+     16.4776,
+     32.3438,
+     33.4741
+    ],
+    "rxWindow": [
+     40.5764,
+     70.9762
+    ],
+    "receivers": [
+     62,
+     64
+    ],
+    "physics": 30631,
+    "anim": 30631,
+    "hits": 47,
+    "unique": 16,
+    "sampleMetres": 591.76,
+    "observedAgentSec": 1446.76,
+    "LPush": 1.0282,
+    "LContact": 0.6679,
+    "LCalls": 18.1719,
+    "LSolves": 17.7151,
+    "PAccept": 16.305,
+    "PNoXZ": 1.41
+   },
+   "missed": 0,
+   "dup": 0,
+   "dead": 20,
+   "replacement": 20,
+   "lastHit": 90.018,
+   "route": {
+    "frame": 4502.0,
+    "seconds": 90.0185,
+    "tried": 0.0,
+    "chosen": 0.0,
+    "rays": 0.0,
+    "sweeps": 0.0,
+    "probes": 0.0,
+    "ticks": 74439.0,
+    "query": 0.0,
+    "geometry": 0.0,
+    "miss": 0.0
+   },
+   "cost40": {
+    "LPush": 1.0335,
+    "LContact": 0.6719,
+    "LFeet": 0.2471,
+    "LWall": 0.1936,
+    "LCalls": 18.2535,
+    "LSolves": 17.7892,
+    "PAccept": 16.3676,
+    "PBlocked": 1.3382,
+    "LNear": 1.5757,
+    "PNoXZ": 1.4216,
+    "PNoXZTicks": 0.1368,
+    "PSmall": 0.0614,
+    "PSmallTicks": 0.003,
+    "PZeroFall": 0.0
+   },
+   "pushSums": [
+    1636.213,
+    1577.485
+   ],
+   "fixedLow": 1,
+   "forward": 1.6469533333333333,
+   "entry": {
+    "20": [
+     64,
+     5.261
+    ],
+    "2": [
+     61,
+     23.653
+    ]
+   },
+   "contact": {
+    "LPush": 1.0335,
+    "LCalls": 18.2535,
+    "LContact": 0.6719,
+    "LSolves": 17.7892
+   },
+   "high": 0,
+   "terminals": {
+    "DEAD": 20,
+    "FOLLOW": 44
+   },
+   "failures": {},
+   "fallAudit": {},
+   "unresolved": [],
+   "finalOther": {},
+   "noHigh": [],
+   "adaptive": [
+    89.2194,
+    0.0,
+    2201.0,
+    1320.0,
+    0.0,
+    1501.0,
+    688.0
+   ],
+   "PAD124": [
+    1813.0,
+    1480.0,
+    1447.0,
+    0.0,
+    1349.0,
+    56498.0,
+    5360.0,
+    0.0
+   ],
+   "UNION124": [
+    256.0,
+    236.0,
+    20.0,
+    0.0
+   ],
+   "pressure146": [
+    {
+     "core": 0.0128,
+     "reservation": 0.00237,
+     "volume": 0.0216,
+     "hull": 0.03297,
+     "floor": 0.00862,
+     "solve": 0.15013,
+     "approve": 0.00357,
+     "blank": 0.00017,
+     "attempts": 4.266,
+     "reservationN": 4.266,
+     "volumeN": 4.266,
+     "hullBlocked": 0.008,
+     "floorN": 4.258,
+     "solveN": 4.258,
+     "approveN": 4.108,
+     "LPush": 0.24939,
+     "LContact": 0.14322,
+     "LFeet": 0.05192,
+     "LWall": 0.04274,
+     "LCalls": 4.562,
+     "LSolves": 4.258,
+     "PAccept": 4.108,
+     "ticks": 500,
+     "fromT": 0.0,
+     "toT": 9.9906,
+     "outside": 0.1062,
+     "unassigned": 0.0173,
+     "probe157": [
+      0.346,
+      0.148,
+      0.006
+     ]
+    },
+    {
+     "core": 0.04616,
+     "reservation": 0.00738,
+     "volume": 0.03426,
+     "hull": 0.14794,
+     "floor": 0.03408,
+     "solve": 0.66129,
+     "approve": 0.01295,
+     "blank": 0.00068,
+     "attempts": 17.73246,
+     "reservationN": 17.5092,
+     "volumeN": 17.5092,
+     "hullBlocked": 0.08536,
+     "floorN": 17.42385,
+     "solveN": 17.42385,
+     "approveN": 16.14884,
+     "LPush": 1.00107,
+     "LContact": 0.63869,
+     "LFeet": 0.23511,
+     "LWall": 0.18558,
+     "LCalls": 18.16698,
+     "LSolves": 17.42385,
+     "PAccept": 16.14884,
+     "ticks": 3749,
+     "fromT": 10.0066,
+     "toT": 84.9971,
+     "outside": 0.3624,
+     "unassigned": 0.057,
+     "probe157": [
+      0.5372,
+      0.3774,
+      0.0117
+     ]
+    },
+    {
+     "core": 0.04827,
+     "reservation": 0.00777,
+     "volume": 0.025,
+     "hull": 0.15432,
+     "floor": 0.03544,
+     "solve": 0.69046,
+     "approve": 0.01346,
+     "blank": 0.00069,
+     "attempts": 17.99733,
+     "reservationN": 17.80254,
+     "volumeN": 17.80254,
+     "hullBlocked": 0.01334,
+     "floorN": 17.78919,
+     "solveN": 17.78919,
+     "approveN": 16.36758,
+     "LPush": 1.03348,
+     "LContact": 0.67191,
+     "LFeet": 0.24708,
+     "LWall": 0.19359,
+     "LCalls": 18.2535,
+     "LSolves": 17.78919,
+     "PAccept": 16.36758,
+     "ticks": 1499,
+     "fromT": 40.0054,
+     "toT": 69.9923,
+     "outside": 0.3616,
+     "unassigned": 0.0588,
+     "probe157": [
+      0.1021,
+      0.1001,
+      0.0027
+     ]
+    },
+    {
+     "core": 0.04053,
+     "reservation": 0.00659,
+     "volume": 0.02154,
+     "hull": 0.14324,
+     "floor": 0.0322,
+     "solve": 0.61777,
+     "approve": 0.01159,
+     "blank": 0.00058,
+     "attempts": 15.03071,
+     "reservationN": 14.89987,
+     "volumeN": 14.89987,
+     "hullBlocked": 0.00801,
+     "floorN": 14.89186,
+     "solveN": 14.89186,
+     "approveN": 13.55407,
+     "LPush": 0.9229,
+     "LContact": 0.60139,
+     "LFeet": 0.22743,
+     "LWall": 0.17843,
+     "LCalls": 15.31375,
+     "LSolves": 14.89186,
+     "PAccept": 13.55407,
+     "ticks": 749,
+     "fromT": 70.0083,
+     "toT": 84.9971,
+     "outside": 0.3215,
+     "unassigned": 0.0494,
+     "probe157": [
+      0.1228,
+      0.1228,
+      0.004
+     ]
+    }
+   ],
+   "reuse": false,
+   "probe157": [
+    4501,
+    2201,
+    1501,
+    47,
+    0,
+    0,
+    0,
+    0
+   ],
+   "audit160": [
+    {
+     "lo": 0.0,
+     "hi": 90.0185,
+     "ticks": 4501,
+     "requests": 2201.0,
+     "boxMsTick": 0.00871817,
+     "hullMsTick": 0.00186119,
+     "blocked": 0.0,
+     "both": 1501.0,
+     "error": 0.0,
+     "good": 1501.0,
+     "ab": [
+      751.0,
+      27.89814,
+      12.75233
+     ],
+     "ba": [
+      750.0,
+      23.13653,
+      16.6964
+     ],
+     "mean": [
+      25.51892,
+      14.72305
+     ],
+     "netMsTick": -0.00331493
+    },
+    {
+     "lo": 0.0,
+     "hi": 9.9906,
+     "ticks": 500,
+     "requests": 173.0,
+     "boxMsTick": 0.0070178,
+     "hullMsTick": 0.0009948000000000001,
+     "blocked": 0.0,
+     "both": 74.0,
+     "error": 0.0,
+     "good": 74.0,
+     "ab": [
+      37.0,
+      28.38649,
+      12.42432
+     ],
+     "ba": [
+      37.0,
+      24.28378,
+      16.99189
+     ],
+     "mean": [
+      26.33514,
+      14.70811
+     ],
+     "netMsTick": -0.00433329
+    },
+    {
+     "lo": 10.0066,
+     "hi": 84.9971,
+     "ticks": 3749,
+     "requests": 2014.0,
+     "boxMsTick": 0.00942766,
+     "hullMsTick": 0.00208378,
+     "blocked": 0.0,
+     "both": 1415.0,
+     "error": 0.0,
+     "good": 1415.0,
+     "ab": [
+      708.0,
+      27.87401,
+      12.80042
+     ],
+     "ba": [
+      707.0,
+      23.08105,
+      16.70948
+     ],
+     "mean": [
+      25.47922,
+      14.75357
+     ],
+     "netMsTick": -0.00336077
+    },
+    {
+     "lo": 40.0054,
+     "hi": 69.9923,
+     "ticks": 1499,
+     "requests": 153.0,
+     "boxMsTick": 0.002997,
+     "hullMsTick": 0.00054943,
+     "blocked": 0.0,
+     "both": 150.0,
+     "error": 0.0,
+     "good": 150.0,
+     "ab": [
+      75.0,
+      27.63467,
+      13.384
+     ],
+     "ba": [
+      75.0,
+      23.88267,
+      17.97467
+     ],
+     "mean": [
+      25.75867,
+      15.67933
+     ],
+     "netMsTick": -0.00145613
+    },
+    {
+     "lo": 70.0083,
+     "hi": 84.9971,
+     "ticks": 749,
+     "requests": 92.0,
+     "boxMsTick": 0.0033827799999999997,
+     "hullMsTick": 0.00066862,
+     "blocked": 0.0,
+     "both": 92.0,
+     "error": 0.0,
+     "good": 92.0,
+     "ab": [
+      46.0,
+      28.61522,
+      13.36304
+     ],
+     "ba": [
+      46.0,
+      23.46522,
+      15.42609
+     ],
+     "mean": [
+      26.04022,
+      14.39457
+     ],
+     "netMsTick": -0.00130461
+    }
+   ],
+   "coverageVs6cm": [
+    342,
+    937,
+    12
+   ]
+  },
+  {
+   "setup": "9d9e3bf4b3d186b2c19fe6338ac2eabd8ba9ade0051b7e5d4868a1b72e1cfe3e",
+   "run": "PZL64B17311",
+   "arm": "dual-read",
+   "sourceRunId": "runtime-20270102-105645",
+   "buildId": "485eb513cd16abfe8363675ea8fb1418a2852b5b513bd94759ebf09acd03fcd6",
+   "spawn": "b25d53b30db809c6d207f7b9a4b3376092e033c2a9361be946b42f11e126fefd",
+   "n": 64,
+   "scenario": "elevation90",
+   "gates": {
+    "NEXT_START": 19,
+    "NEXT_FRESH_VISUAL": 143,
+    "NEXT_ATTACK_CAPACITY": 306,
+    "NEXT_OLDER_ATTACK_WAITER": 398,
+    "FIRST_OLDER_ATTACK_WAITER": 310,
+    "FIRST_ATTACK_CAPACITY": 137,
+    "FIRST_START": 8,
+    "NEXT_COOLDOWN": 1427
+   },
+   "begins": 131,
+   "attackers": 54,
+   "repeats": 77,
+   "afterGoal": 47,
+   "histogram": {
+    "5": 4,
+    "2": 19,
+    "1": 17,
+    "7": 2,
+    "6": 2,
+    "3": 10
+   },
+   "hits": 121,
+   "unique": 52,
+   "goalUpdates": 319,
+   "goalSurvivors": 64,
+   "minRepeat": 1.8000000000000007,
+   "rawHash": "0d1be2e06acfd70309af4b8cee519653f0ce44baf7d2028ca2538ba6c0fb0967",
+   "server": [
+    17.1873,
+    32.4471,
+    34.6794
+   ],
+   "client": [
+    10.0,
+    16.0,
+    17.0
+   ],
+   "cpu": [
+    427.481,
+    1487.237
+   ],
+   "common": {
+    "window": [
+     40.78802070983228,
+     70.7423
+    ],
+    "ticks": 1496,
+    "ms": [
+     17.1281,
+     32.5211,
+     35.0519
+    ],
+    "rxWindow": [
+     40.5985,
+     70.9943
+    ],
+    "receivers": [
+     64,
+     64
+    ],
+    "physics": 38912,
+    "anim": 38912,
+    "hits": 44,
+    "unique": 39,
+    "sampleMetres": 1045.21,
+    "observedAgentSec": 1815.35,
+    "LPush": 0.0,
+    "LContact": 0.0,
+    "LCalls": 0.0,
+    "LSolves": 0.0,
+    "PAccept": 0.0,
+    "PNoXZ": 0.0
+   },
+   "missed": 0,
+   "dup": 0,
+   "dead": 0,
+   "replacement": 0,
+   "lastHit": 89.06,
+   "route": {
+    "frame": 4494.0,
+    "seconds": 90.0085,
+    "tried": 0.0,
+    "chosen": 0.0,
+    "rays": 0.0,
+    "sweeps": 0.0,
+    "probes": 0.0,
+    "ticks": 16152.0,
+    "query": 0.0,
+    "geometry": 0.0,
+    "miss": 0.0
+   },
+   "cost40": {
+    "LPush": 0.0,
+    "LContact": 0.0,
+    "LFeet": 0.0,
+    "LWall": 0.0,
+    "LCalls": 0.0,
+    "LSolves": 0.0,
+    "PAccept": 0.0,
+    "PBlocked": 0.0,
+    "LNear": 0.0,
+    "PNoXZ": 0.0,
+    "PNoXZTicks": 0.0,
+    "PSmall": 0.0,
+    "PSmallTicks": 0.0,
+    "PZeroFall": 0.0
+   },
+   "pushSums": [
+    2766.498,
+    2665.219
+   ],
+   "fixedLow": 0,
+   "forward": null,
+   "entry": {
+    "20": [
+     64,
+     0.0
+    ],
+    "2": [
+     64,
+     11.192
+    ]
+   },
+   "contact": {
+    "LPush": 0.0,
+    "LCalls": 0.0,
+    "LContact": 0.0,
+    "LSolves": 0.0
+   },
+   "high": 56,
+   "terminals": {
+    "FOLLOW": 62,
+    "MOTION": 2
+   },
+   "failures": {
+    "ENTRY_ALIGNMENT_NO_PROGRESS": 15,
+    "EXIT_LEASE_BACKOFF": 2,
+    "ENTRY_STALL_BACKOFF": 1
+   },
+   "fallAudit": {
+    "fall": 70,
+    "land": 70,
+    "resume": 70
+   },
+   "unresolved": [],
+   "finalOther": {
+    "16": [
+     [
+      65.626,
+      "LAND",
+      "EGRESS",
+      "high_to_ground_lane_-2"
+     ],
+     [
+      66.032,
+      "EGRESS",
+      "FOLLOW",
+      "none"
+     ],
+     [
+      88.887,
+      "FOLLOW",
+      "MOTION",
+      "ground_to_low_lane_-1"
+     ]
+    ],
+    "20": [
+     [
+      65.079,
+      "LAND",
+      "EGRESS",
+      "high_to_ground_lane_1"
+     ],
+     [
+      65.485,
+      "EGRESS",
+      "FOLLOW",
+      "none"
+     ],
+     [
+      88.934,
+      "FOLLOW",
+      "MOTION",
+      "ground_to_low"
+     ]
+    ]
+   },
+   "noHigh": [
+    "0",
+    "6",
+    "11",
+    "23",
+    "29",
+    "32",
+    "39",
+    "43"
+   ],
+   "adaptive": [
+    89.1985,
+    0.0,
+    4508.0,
+    0.0,
+    0.0,
+    4499.0,
+    0.0
+   ],
+   "PAD124": [
+    4484.0,
+    3959.0,
+    3882.0,
+    0.0,
+    3654.0,
+    157625.0,
+    13988.0,
+    0.0
+   ],
+   "UNION124": [
+    149.0,
+    141.0,
+    8.0,
+    0.0
+   ],
+   "pressure146": [
+    {
+     "core": 0.05687,
+     "reservation": 0.00849,
+     "volume": 0.0867,
+     "hull": 0.17532,
+     "floor": 0.04295,
+     "solve": 0.84411,
+     "approve": 0.01651,
+     "blank": 0.00087,
+     "attempts": 21.548,
+     "reservationN": 21.502,
+     "volumeN": 21.502,
+     "hullBlocked": 0.0,
+     "floorN": 21.502,
+     "solveN": 21.502,
+     "approveN": 21.288,
+     "LPush": 1.30084,
+     "LContact": 0.70849,
+     "LFeet": 0.2967,
+     "LWall": 0.22261,
+     "LCalls": 22.01,
+     "LSolves": 21.502,
+     "PAccept": 21.288,
+     "ticks": 500,
+     "fromT": 0.0,
+     "toT": 9.98563,
+     "outside": 0.5924,
+     "unassigned": 0.0699,
+     "probe157": [
+      6.826,
+      6.818,
+      0.214
+     ]
+    },
+    {
+     "core": 0.00612,
+     "reservation": 0.00091,
+     "volume": 0.00628,
+     "hull": 0.01819,
+     "floor": 0.0044,
+     "solve": 0.08142,
+     "approve": 0.00172,
+     "blank": 9e-05,
+     "attempts": 2.3074,
+     "reservationN": 2.2772,
+     "volumeN": 2.2772,
+     "hullBlocked": 0.00053,
+     "floorN": 2.27666,
+     "solveN": 2.27666,
+     "approveN": 2.18712,
+     "LPush": 0.12663,
+     "LContact": 0.07421,
+     "LFeet": 0.03023,
+     "LWall": 0.02278,
+     "LCalls": 2.38118,
+     "LSolves": 2.27666,
+     "PAccept": 2.18712,
+     "ticks": 3741,
+     "fromT": 10.0066,
+     "toT": 84.986,
+     "outside": 0.0524,
+     "unassigned": 0.0076,
+     "probe157": [
+      0.2927,
+      0.2914,
+      0.0091
+     ]
+    },
+    {
+     "core": 0.0,
+     "reservation": 0.0,
+     "volume": 0.0,
+     "hull": 0.0,
+     "floor": 0.0,
+     "solve": 0.0,
+     "approve": 0.0,
+     "blank": 0.0,
+     "attempts": 0.0,
+     "reservationN": 0.0,
+     "volumeN": 0.0,
+     "hullBlocked": 0.0,
+     "floorN": 0.0,
+     "solveN": 0.0,
+     "approveN": 0.0,
+     "LPush": 0.0,
+     "LContact": 0.0,
+     "LFeet": 0.0,
+     "LWall": 0.0,
+     "LCalls": 0.0,
+     "LSolves": 0.0,
+     "PAccept": 0.0,
+     "ticks": 1497,
+     "fromT": 40.0076,
+     "toT": 69.9964,
+     "outside": 0.0,
+     "unassigned": 0.0,
+     "probe157": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "core": 0.0,
+     "reservation": 0.0,
+     "volume": 0.0,
+     "hull": 0.0,
+     "floor": 0.0,
+     "solve": 0.0,
+     "approve": 0.0,
+     "blank": 0.0,
+     "attempts": 0.0,
+     "reservationN": 0.0,
+     "volumeN": 0.0,
+     "hullBlocked": 0.0,
+     "floorN": 0.0,
+     "solveN": 0.0,
+     "approveN": 0.0,
+     "LPush": 0.0,
+     "LContact": 0.0,
+     "LFeet": 0.0,
+     "LWall": 0.0,
+     "LCalls": 0.0,
+     "LSolves": 0.0,
+     "PAccept": 0.0,
+     "ticks": 746,
+     "fromT": 70.0074,
+     "toT": 84.986,
+     "outside": 0.0,
+     "unassigned": 0.0,
+     "probe157": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "reuse": false,
+   "probe157": [
+    4493,
+    4508,
+    4499,
+    141,
+    0,
+    0,
+    0,
+    0
+   ],
+   "audit160": [
+    {
+     "lo": 0.0,
+     "hi": 90.0085,
+     "ticks": 4493,
+     "requests": 4508.0,
+     "boxMsTick": 0.009119009999999999,
+     "hullMsTick": 0.00615297,
+     "blocked": 0.0,
+     "both": 4499.0,
+     "error": 0.0,
+     "good": 4499.0,
+     "ab": [
+      2250.0,
+      30.85662,
+      13.35787
+     ],
+     "ba": [
+      2249.0,
+      25.93926,
+      16.60445
+     ],
+     "mean": [
+      28.39849,
+      14.9808
+     ],
+     "netMsTick": 0.010277290000000001
+    },
+    {
+     "lo": 0.0,
+     "hi": 9.98563,
+     "ticks": 500,
+     "requests": 3413.0,
+     "boxMsTick": 0.057397199999999995,
+     "hullMsTick": 0.0437402,
+     "blocked": 0.0,
+     "both": 3409.0,
+     "error": 0.0,
+     "good": 3409.0,
+     "ab": [
+      1705.0,
+      31.32833,
+      13.23249
+     ],
+     "ba": [
+      1704.0,
+      26.35839,
+      16.4821
+     ],
+     "mean": [
+      28.84409,
+      14.85682
+     ],
+     "netMsTick": 0.08034132
+    },
+    {
+     "lo": 10.0066,
+     "hi": 84.986,
+     "ticks": 3741,
+     "requests": 1095.0,
+     "boxMsTick": 0.0032807,
+     "hullMsTick": 0.00154376,
+     "blocked": 0.0,
+     "both": 1090.0,
+     "error": 0.0,
+     "good": 1090.0,
+     "ab": [
+      545.0,
+      29.38092,
+      13.75009
+     ],
+     "ba": [
+      545.0,
+      24.62881,
+      16.98697
+     ],
+     "mean": [
+      27.00486,
+      15.36853
+     ],
+     "netMsTick": 0.0016052500000000001
+    },
+    {
+     "lo": 40.0076,
+     "hi": 69.9964,
+     "ticks": 1497,
+     "requests": 0.0,
+     "boxMsTick": 0.0,
+     "hullMsTick": 0.0,
+     "blocked": 0.0,
+     "both": 0.0,
+     "error": 0.0,
+     "good": 0.0,
+     "ab": [
+      0.0,
+      null,
+      null
+     ],
+     "ba": [
+      0.0,
+      null,
+      null
+     ],
+     "mean": [
+      null,
+      null
+     ],
+     "netMsTick": 0.0
+    },
+    {
+     "lo": 70.0074,
+     "hi": 84.986,
+     "ticks": 746,
+     "requests": 0.0,
+     "boxMsTick": 0.0,
+     "hullMsTick": 0.0,
+     "blocked": 0.0,
+     "both": 0.0,
+     "error": 0.0,
+     "good": 0.0,
+     "ab": [
+      0.0,
+      null,
+      null
+     ],
+     "ba": [
+      0.0,
+      null,
+      null
+     ],
+     "mean": [
+      null,
+      null
+     ],
+     "netMsTick": 0.0
+    }
+   ],
+   "coverageVs6cm": [
+    1363,
+    3994,
+    45
+   ]
+  }
+ ],
+ "loadGroups": {
+  "16033": {
+   "4": {
+    "ticks": 511,
+    "queries": 1670.0,
+    "opened": 1116.0,
+    "boxUs": 15.242,
+    "netUs": -5.255
+   },
+   "1": {
+    "ticks": 73,
+    "queries": 73.0,
+    "opened": 35.0,
+    "boxUs": 15.563,
+    "netUs": -9.514
+   },
+   "16": {
+    "ticks": 1048,
+    "queries": 7287.0,
+    "opened": 5386.0,
+    "boxUs": 13.307,
+    "netUs": -2.191
+   }
+  },
+  "16057": {
+   "1": {
+    "ticks": 17,
+    "queries": 17.0,
+    "opened": 4.0,
+    "boxUs": 19.094,
+    "netUs": -15.517
+   },
+   "4": {
+    "ticks": 34,
+    "queries": 119.0,
+    "opened": 77.0,
+    "boxUs": 12.158,
+    "netUs": 2.684
+   },
+   "16": {
+    "ticks": 15,
+    "queries": 142.0,
+    "opened": 114.0,
+    "boxUs": 8.917,
+    "netUs": 8.376
+   },
+   "64": {
+    "ticks": 111,
+    "queries": 4828.0,
+    "opened": 3860.0,
+    "boxUs": 7.727,
+    "netUs": 11.804
+   },
+   "1000": {
+    "ticks": 480,
+    "queries": 51241.0,
+    "opened": 43879.0,
+    "boxUs": 7.968,
+    "netUs": 15.342
+   }
+  },
+  "17233": {
+   "1": {
+    "ticks": 287,
+    "queries": 287.0,
+    "opened": 263.0,
+    "boxUs": 32.17,
+    "netUs": -17.703
+   },
+   "4": {
+    "ticks": 249,
+    "queries": 698.0,
+    "opened": 369.0,
+    "boxUs": 20.864,
+    "netUs": -12.292
+   },
+   "16": {
+    "ticks": 181,
+    "queries": 1216.0,
+    "opened": 869.0,
+    "boxUs": 12.701,
+    "netUs": -1.036
+   }
+  },
+  "17311": {
+   "16": {
+    "ticks": 273,
+    "queries": 2683.0,
+    "opened": 2678.0,
+    "boxUs": 9.607,
+    "netUs": 9.024
+   },
+   "64": {
+    "ticks": 70,
+    "queries": 1760.0,
+    "opened": 1756.0,
+    "boxUs": 8.083,
+    "netUs": 12.39
+   },
+   "4": {
+    "ticks": 17,
+    "queries": 65.0,
+    "opened": 65.0,
+    "boxUs": 14.949,
+    "netUs": 2.425
+   }
+  }
+ },
+ "existingWindows": {
+  "17032": {
+   "0": {
+    "mid": 49.4,
+    "front": 14.6,
+    "outer": 45.9,
+    "inner": 2.3,
+    "close": 1.2,
+    "ticks": 456,
+    "start": 0.0,
+    "end": 9.11263,
+    "samples": 10,
+    "req": 0.6689,
+    "opened": 0.6053,
+    "perMid": 0.0123
+   },
+   "10": {
+    "mid": 48,
+    "front": 16,
+    "outer": 16.6,
+    "inner": 10.2,
+    "close": 21.2,
+    "ticks": 457,
+    "start": 10.1346,
+    "end": 19.2735,
+    "samples": 10,
+    "req": 1.965,
+    "opened": 0.7374,
+    "perMid": 0.0154
+   },
+   "20": {
+    "mid": 45.45,
+    "front": 16,
+    "outer": 0.7,
+    "inner": 5.5,
+    "close": 39.25,
+    "ticks": 963,
+    "start": 20.2755,
+    "end": 39.5463,
+    "samples": 20,
+    "req": 0.1111,
+    "opened": 0.0187,
+    "perMid": 0.0004
+   },
+   "40": {
+    "mid": 35.4,
+    "front": 16,
+    "outer": 0,
+    "inner": 2.03,
+    "close": 33.37,
+    "ticks": 1467,
+    "start": 40.5633,
+    "end": 69.8961,
+    "samples": 30,
+    "req": 0.0,
+    "opened": 0.0,
+    "perMid": 0.0
+   },
+   "70": {
+    "mid": 28.14,
+    "front": 16,
+    "outer": 0,
+    "inner": 0.79,
+    "close": 27.36,
+    "ticks": 657,
+    "start": 70.9251,
+    "end": 84.0659,
+    "samples": 14,
+    "req": 0.0,
+    "opened": 0.0,
+    "perMid": 0.0
+   }
+  },
+  "17033": {
+   "0": {
+    "mid": 49.4,
+    "front": 14.6,
+    "outer": 44.9,
+    "inner": 3.7,
+    "close": 0.8,
+    "ticks": 457,
+    "start": 0.0,
+    "end": 9.1506,
+    "samples": 10,
+    "req": 0.4595,
+    "opened": 0.3786,
+    "perMid": 0.0077
+   },
+   "10": {
+    "mid": 48,
+    "front": 16,
+    "outer": 14.6,
+    "inner": 12.4,
+    "close": 21,
+    "ticks": 455,
+    "start": 10.1596,
+    "end": 19.2735,
+    "samples": 10,
+    "req": 1.778,
+    "opened": 0.7363,
+    "perMid": 0.0153
+   },
+   "20": {
+    "mid": 45.45,
+    "front": 16,
+    "outer": 2.75,
+    "inner": 8.05,
+    "close": 34.65,
+    "ticks": 962,
+    "start": 20.2855,
+    "end": 39.5233,
+    "samples": 20,
+    "req": 0.0104,
+    "opened": 0.0042,
+    "perMid": 0.0001
+   },
+   "40": {
+    "mid": 35.4,
+    "front": 16,
+    "outer": 1.3,
+    "inner": 2.57,
+    "close": 31.53,
+    "ticks": 1468,
+    "start": 40.5402,
+    "end": 69.9129,
+    "samples": 30,
+    "req": 0.0259,
+    "opened": 0.0082,
+    "perMid": 0.0002
+   },
+   "70": {
+    "mid": 28.14,
+    "front": 16,
+    "outer": 0,
+    "inner": 1.57,
+    "close": 26.57,
+    "ticks": 658,
+    "start": 70.9319,
+    "end": 84.0797,
+    "samples": 14,
+    "req": 0.0,
+    "opened": 0.0,
+    "perMid": 0.0
+   }
+  },
+  "16454": {
+   "0": {
+    "mid": 311.2,
+    "front": 89.2,
+    "outer": 303.4,
+    "inner": 7.3,
+    "close": 0.5,
+    "ticks": 227,
+    "start": 0.0,
+    "end": 9.15997,
+    "samples": 10,
+    "req": 26.0485,
+    "opened": 24.2291,
+    "perMid": 0.0779
+   },
+   "10": {
+    "mid": 470.6,
+    "front": 100,
+    "outer": 416.1,
+    "inner": 48.7,
+    "close": 5.8,
+    "ticks": 96,
+    "start": 10.204,
+    "end": 19.736,
+    "samples": 10,
+    "req": 163.4583,
+    "opened": 144.6354,
+    "perMid": 0.3073
+   },
+   "20": {
+    "mid": 847.84,
+    "front": 100,
+    "outer": 746.32,
+    "inner": 84.42,
+    "close": 17.11,
+    "ticks": 168,
+    "start": 20.753,
+    "end": 39.73,
+    "samples": 19,
+    "req": 406.619,
+    "opened": 387.9643,
+    "perMid": 0.4576
+   },
+   "40": {
+    "mid": 887.5,
+    "front": 100,
+    "outer": 751.54,
+    "inner": 114.86,
+    "close": 21.11,
+    "ticks": 197,
+    "start": 40.766,
+    "end": 69.419,
+    "samples": 28,
+    "req": 722.4873,
+    "opened": 702.4975,
+    "perMid": 0.7915
+   },
+   "70": {
+    "mid": 880.21,
+    "front": 100,
+    "outer": 729.14,
+    "inner": 131.93,
+    "close": 19.14,
+    "ticks": 94,
+    "start": 70.49,
+    "end": 84.193,
+    "samples": 14,
+    "req": 720.617,
+    "opened": 695.0106,
+    "perMid": 0.7896
+   }
+  },
+  "16459": {
+   "0": {
+    "mid": 312.4,
+    "front": 88.2,
+    "outer": 306.3,
+    "inner": 6,
+    "close": 0.1,
+    "ticks": 230,
+    "start": 0.0,
+    "end": 9.20198,
+    "samples": 10,
+    "req": 24.9174,
+    "opened": 23.8087,
+    "perMid": 0.0762
+   },
+   "10": {
+    "mid": 472.1,
+    "front": 100,
+    "outer": 416.2,
+    "inner": 50.7,
+    "close": 5.2,
+    "ticks": 96,
+    "start": 10.202,
+    "end": 19.574,
+    "samples": 10,
+    "req": 161.2083,
+    "opened": 144.2708,
+    "perMid": 0.3056
+   },
+   "20": {
+    "mid": 840.74,
+    "front": 100,
+    "outer": 738.95,
+    "inner": 79.05,
+    "close": 22.74,
+    "ticks": 158,
+    "start": 20.579,
+    "end": 39.81,
+    "samples": 19,
+    "req": 391.0253,
+    "opened": 372.2975,
+    "perMid": 0.4428
+   },
+   "40": {
+    "mid": 887.5,
+    "front": 100,
+    "outer": 750.54,
+    "inner": 111.79,
+    "close": 25.18,
+    "ticks": 194,
+    "start": 40.856,
+    "end": 69.4421,
+    "samples": 28,
+    "req": 705.9897,
+    "opened": 687.2577,
+    "perMid": 0.7744
+   },
+   "70": {
+    "mid": 880.21,
+    "front": 100,
+    "outer": 732.71,
+    "inner": 122.86,
+    "close": 24.64,
+    "ticks": 95,
+    "start": 70.4531,
+    "end": 84.111,
+    "samples": 14,
+    "req": 721.9158,
+    "opened": 693.7263,
+    "perMid": 0.7881
+   }
+  }
+ },
+ "existingBodies": {
+  "17032": {
+   "all": [
+    26003,
+    3921,
+    92315,
+    260030
+   ],
+   "by": {
+    "front": [
+     13,
+     6760,
+     2,
+     27037,
+     67600,
+     4.0,
+     10.0
+    ],
+    "inner4": [
+     23,
+     12791,
+     3899,
+     39474,
+     127910,
+     3.086,
+     10.0
+    ],
+    "changed": [
+     21,
+     4242,
+     4,
+     16965,
+     42420,
+     3.999,
+     10.0
+    ],
+    "mixed4": [
+     7,
+     2210,
+     16,
+     8839,
+     22100,
+     4.0,
+     10.0
+    ]
+   }
+  },
+  "17033": {
+   "all": [
+    24437,
+    2277,
+    91125,
+    244250
+   ],
+   "by": {
+    "front": [
+     12,
+     5454,
+     443,
+     20487,
+     54540,
+     3.756,
+     10.0
+    ],
+    "changed": [
+     22,
+     4839,
+     643,
+     17427,
+     48390,
+     3.601,
+     10.0
+    ],
+    "mixed4": [
+     15,
+     6940,
+     61,
+     27727,
+     69400,
+     3.995,
+     10.0
+    ],
+    "inner4": [
+     13,
+     6934,
+     1097,
+     24490,
+     69340,
+     3.532,
+     10.0
+    ],
+    "cross": [
+     2,
+     270,
+     33,
+     994,
+     2580,
+     3.681,
+     9.556
+    ]
+   }
+  },
+  "16454": {
+   "all": [
+    177756,
+    1846,
+    234500,
+    577075
+   ],
+   "by": {
+    "front": [
+     97,
+     18408,
+     203,
+     73023,
+     184080,
+     3.967,
+     10.0
+    ],
+    "outer": [
+     732,
+     131353,
+     1017,
+     64584,
+     149545,
+     0.492,
+     1.138
+    ],
+    "band": [
+     82,
+     14247,
+     626,
+     54678,
+     139790,
+     3.838,
+     9.812
+    ],
+    "changed": [
+     21,
+     1372,
+     0,
+     5488,
+     13720,
+     4.0,
+     10.0
+    ],
+    "inner4": [
+     10,
+     1837,
+     0,
+     7348,
+     18370,
+     4.0,
+     10.0
+    ],
+    "cross": [
+     44,
+     8053,
+     0,
+     19435,
+     46710,
+     2.413,
+     5.8
+    ],
+    "mixed4": [
+     14,
+     2486,
+     0,
+     9944,
+     24860,
+     4.0,
+     10.0
+    ]
+   }
+  },
+  "16459": {
+   "all": [
+    174039,
+    1858,
+    234941,
+    575755
+   ],
+   "by": {
+    "front": [
+     95,
+     18061,
+     42,
+     72244,
+     180610,
+     4.0,
+     10.0
+    ],
+    "outer": [
+     730,
+     127691,
+     1024,
+     63403,
+     146655,
+     0.497,
+     1.149
+    ],
+    "band": [
+     76,
+     13042,
+     609,
+     50498,
+     128700,
+     3.872,
+     9.868
+    ],
+    "mixed4": [
+     21,
+     3881,
+     0,
+     15517,
+     38790,
+     3.998,
+     9.995
+    ],
+    "changed": [
+     23,
+     1743,
+     0,
+     6558,
+     16240,
+     3.762,
+     9.317
+    ],
+    "inner4": [
+     10,
+     1829,
+     183,
+     7128,
+     18290,
+     3.897,
+     10.0
+    ],
+    "cross": [
+     45,
+     7792,
+     0,
+     19593,
+     46470,
+     2.515,
+     5.964
+    ]
+   }
+  }
+ },
+ "columns": "agents solves failures sweeps rays sweepsPerSolve raysPerSolve",
+ "inputs": [
+  {
+   "run": 16454,
+   "ids": [
+    228,
+    347,
+    63,
+    344,
+    218,
+    201,
+    284,
+    39,
+    72,
+    104,
+    191,
+    306,
+    62,
+    87,
+    240,
+    220,
+    215,
+    74,
+    331,
+    43,
+    288,
+    342,
+    264,
+    883,
+    233,
+    847,
+    223,
+    167,
+    383,
+    172,
+    147,
+    391,
+    91,
+    99,
+    207,
+    37,
+    73,
+    150,
+    357,
+    89,
+    245,
+    48,
+    177,
+    283,
+    58,
+    296,
+    310,
+    269,
+    398,
+    53,
+    267,
+    766,
+    705,
+    82,
+    259,
+    330,
+    352,
+    159,
+    135,
+    940,
+    211,
+    155,
+    94,
+    340
+   ],
+   "counts": [
+    10595,
+    394,
+    40595,
+    103440
+   ]
+  },
+  {
+   "run": 16459,
+   "ids": [
+    89,
+    456,
+    192,
+    342,
+    611,
+    172,
+    284,
+    330,
+    267,
+    254,
+    352,
+    99,
+    228,
+    73,
+    766,
+    218,
+    383,
+    347,
+    398,
+    223,
+    87,
+    191,
+    340,
+    63,
+    359,
+    215,
+    245,
+    12,
+    269,
+    160,
+    147,
+    201,
+    700,
+    116,
+    274,
+    187,
+    91,
+    58,
+    357,
+    521,
+    53,
+    159,
+    22,
+    48,
+    27,
+    155,
+    279,
+    289,
+    288,
+    109,
+    240,
+    301,
+    211,
+    72,
+    283,
+    344,
+    306,
+    271,
+    354,
+    296,
+    15,
+    364,
+    39,
+    705
+   ],
+   "counts": [
+    10168,
+    406,
+    39237,
+    100000
+   ]
+  }
+ ],
+ "geometry": [
+  {
+   "valid": 768,
+   "1": 624,
+   "2": 624,
+   "4": 457,
+   "8": 630,
+   "nest": 0,
+   "pattern15": 457,
+   "pattern0": 121,
+   "pattern3": 17,
+   "pattern11": 150,
+   "pattern8": 23
+  },
+  {
+   "valid": 768,
+   "1": 639,
+   "2": 639,
+   "4": 528,
+   "8": 630,
+   "nest": 0,
+   "pattern15": 528,
+   "pattern11": 101,
+   "pattern8": 1,
+   "pattern0": 128,
+   "pattern3": 10
+  }
+ ],
+ "sourceHash": "bfa4e37af7d3283a0d7ee2fd66bb8e8ebf40c4359c1ad790d1a63276393b7e88"
+}
