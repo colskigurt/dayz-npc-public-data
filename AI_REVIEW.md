@@ -1,7 +1,7 @@
-# 정정 및 재분석 | 경유지와 고정 플레이어의 거리 분리
+# 중간층 밀침에서 몸통만 감싼 공간 검사와 3회 구형 검사 대조
 
-기존 1,000마리 ABBA 4건 재분석. 두 번째 쌍에서 후보는 40초에 이미 평균 0.807m 가까웠고 85초에는 0.025m 더 멀었다. 40~70초 움직임 감소만으로 추적 손실을 확정할 수 없다. 접촉 단위 비용은 낮아졌지만 전체 CPU 개선 미입증으로 미채택을 유지한다.
+64·1,000마리 각 1회, 기존 판정 유지. 64마리는 상자 검사 시간이 6.06ms 더 들었다. 1,000마리 40~70초에는 틱당 약 0.289ms 절감 여지만 관측됐다. 전체 CPU 개선 미입증, 미채택.
 
-[시험 보고서](reports/operations/pzl-core-distance-20270102.md) · [측정값](data/pzl-core-distance-20270102.json) · [이전 실험](reports/operations/pzl-inner-motion-review-20270102.md)
+[시험 보고서](reports/operations/pzl-hull-probe-20270102.md) · [측정값](data/pzl-hull-probe-20270102.json) · [거리 정정](reports/operations/pzl-core-distance-20270102.md)
 
-다음 작업은 중간층의 솔버 외부 밀침 비용 검토다. 운영판 반영 없음.
+다음 작업은 발·관절 공통 연산 검토다. 운영판 반영 없음.
